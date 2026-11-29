@@ -780,6 +780,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | 🟢 Plants Vs. Zombies: DLC Edition | *beta*-2.5.2 | 20/11/2026 | [aks796/<br>pvzdlc_nx](https://github.com/aks796/pvzdlc_nx) | |  |  
 | PokeMMO | 1.1.9 | 09/11/2026 | [Petit-Prince-dev/<br>PokeMMO-NX](https://github.com/Petit-Prince-dev/PokeMMO-NX) | [Link](https://gbatemp.net/threads/pokemmo-is-now-running-natively-on-the-nintendo-switch.685027/) |  |  
 | Project Zomboid | 0.5 | 29/10/2026 | [etonedemid/<br>zomboid-switch](https://github.com/etonedemid/zomboid-switch) | |  |  
+| 🟢 Psychonauts | 0.5.2 | 28/11/2026 | [Ligux01/<br>Psychonauts-nx](https://github.com/Ligux01/Psychonauts-nx) | |  |  
 | Quake | 0.93.3 NX | 04/09/2026 | [Thorhax/<br>Quakespasm-NX-Modern](https://github.com/Thorhax/Quakespasm-NX-Modern) | |  |  
 | Quake 2 | 8.21 NX | 01/09/2026 | [Thorhax/<br>Quake2-NX-Modern](https://github.com/Thorhax/Quake2-NX-Modern) | |  |  
 | Quake 4 | 1.2.0 | 15/11/2026 | [VLPLAY-Games/<br>openQ4_S](https://github.com/VLPLAY-Games/openQ4_S) | |  |  
