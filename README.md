@@ -506,7 +506,7 @@ Alphabetized by system  (25)
 | Mass Effect | 0.2.1 | 09/10/2026 | [nebadasSwifty/<br>masseffect-nx](https://github.com/nebadasSwifty/masseffect-nx) | |  |  
 | 🟢 Mass Effect 2 | *pre-release* | 21/11/2026 | [VibePorter/<br>Lazarus](https://github.com/VibePorter/Lazarus) | [Link](https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/) |  |  
 | Max Payne 3 | *released* | 06/11/2026 | [VasilkovND/<br>mp3-nx](https://github.com/VasilkovND/mp3-nx) | |  |  
-| Metal Gear Rising: Revengeance | 0.2.2 | 23/10/2026 | [tuancapoo/<br>mgr-nx-deko](https://github.com/tuancapoo/mgr-nx-deko) | |  |
+| Metal Gear Rising: Revengeance (tuacapoo) | 0.2.2 | 23/10/2026 | [tuancapoo/<br>mgr-nx-deko](https://github.com/tuancapoo/mgr-nx-deko) | |  |
 | 🟢 Metal Gear Rising: Revengeance (Spawnn-7) | 0.4 | 27/11/2026 | [Spawnn-7/<br>Mgrr-nx](https://github.com/Spawnn-7/Mgrr-nx) | |  |    
 | 🟢 Midnight Club Los Angeles | 0.3.0-c230 | 19/11/2026 | [Wivi2013/<br>mcla-nx](https://github.com/Wivi2013/mcla-nx) |  |  
 | Mini Ninjas | 1.0.8 | 05/11/2026 | [infriker/<br>mini-ninjas-nx](https://github.com/infriker/mini-ninjas-nx) | |  |  
