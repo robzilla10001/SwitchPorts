@@ -33,6 +33,7 @@ body:
         - "PC"
         - "Sega Dreamcast"
         - "Sega Genesis (32x contained here also)"
+        - "Sega Saturn"
         - "Sony Playstation"
         - "Sony Playstation 2"
         - "Sony Playstation 4"
@@ -68,6 +69,7 @@ body:
         - "ARMSX2"
         - "PPSSPP"
         - "PPSSPP-NX"
+        - "MKXP-Z-NX"
         - "System22-nx"
         - "YabaSanshiro"
         - "Vita3K"
@@ -97,14 +99,21 @@ body:
         - "Dark Knight Rises"
         - "Dead Space: Sabotage"
         - "Ducktales: Remastered"
+        - "Dungeon Hunter"
+        - "Dungeon Hunter 2"
         - "Disney Crossy Road"
         - "Flappy Birds Family"
+        - "Gangstar: Miami Vindication"
+        - "James Cameron's Avatar"
         - "Jet Set Radio"
         - "Labyrinth 2"
+        - "Modern Combat: Sandstorm"
+        - "Modern Combat 2: Black Pegasus"
         - "Modern Combat 3: Fallen Nation"
         - "Modern Combat 4: Zero Hour"
         - "Need for Speed: Most Wanted"
         - "N.O.V.A. 3: Near Orbit Vanguard Alliance"
+        - "Pivvot"
         - "Plants vs. Zombies Touch"
         - "Rayman: Jungle Run"
         - "Rayman: Fiesta Run"
@@ -124,6 +133,7 @@ body:
       description: "Only fill this in if you chose Android 64bit above."
       options:
         - "Adventures of Mana"
+        - "Afro Samurai"
         - "After Burner Climax"
         - "Angry Birds Classic"
         - "Angry Birds 2"
@@ -283,6 +293,7 @@ body:
         - "The Simpsons (cheviman)"
         - "The Simpsons (Thorhax)"
         - "Virtua Fighter 2"
+        - "Wangan Midnight Maximum Tune 3DX+"
   - type: dropdown
     id: item_xbox
     attributes:
@@ -312,9 +323,11 @@ body:
         - "Manhunt"
         - "Mortal Kombat: Shaolin Monks"
         - "MVP Baseball '05"
+        - "NBA Street: Vol 2"
         - "Need for Speed: Carbon"
         - "Need for Speed: Underground"
         - "Need for Speed: Underground 2"
+        - "Poker Smash"
         - "Shadow the Hedgehog"
         - "Sonic Heroes"
         - "Soulcalibur II"
@@ -323,7 +336,9 @@ body:
         - "Splinter Cell: Double Agent"
         - "Splinter Cell: Pandora Tomorrow"
         - "SSX Tricky"
+        - "SSX 3"
         - "Tom and Jerry: War of the Whiskers"
+        - "Tony Hawk's Underground 2"
   - type: dropdown
     id: item_x360
     attributes:
@@ -356,6 +371,7 @@ body:
         - "Dead Space 1"
         - "Dead Space 2"
         - "Dead Space 3"
+        - "Devil May Cry"
         - "Dishonored (cznn999)"
         - "Dishonored (VibePorter)"
         - "Dragon Ball Raging Blast 2"
@@ -367,6 +383,7 @@ body:
         - "Feeding Frenzy 2: Shipwreck Showdown"
         - "Final Fantasy XIII"
         - "Final Fantasy XIII-2"
+        - "Gears of War"
         - "Gears of War 2"
         - "Grand Theft Auto IV"
         - "Guardian Heroes"
@@ -375,6 +392,7 @@ body:
         - "Hard Corps: Uprising"
         - "Hexic HD"
         - "Hexic 2"
+        - "Ilomilo"
         - "Kameo: Elements of Power"
         - "Ketsui: Kizuna Jigoku Tachi Extra"
         - "A Kingdom for Keflings"
@@ -382,6 +400,7 @@ body:
         - "LEGO Batman: The Videogame"
         - "LEGO Batman 2"
         - "Lost Odyssey"
+        - "Lost Planet 3"
         - "Mass Effect"
         - "Mass Effect 2"
         - "Max Payne 3"
@@ -393,10 +412,10 @@ body:
         - "Mortal Kombat Komplete Edition"
         - "Mushihimesama Futari"
         - "Naruto: Rise of a Ninja"
-        - "NieR"
         - "Need for Speed: Carbon (Kaays)"
         - "Need for Speed: Carbon (zofo007)"
         - "Need for Speed: Most Wanted"
+        - "NieR Gestalt"
         - "Nights into Dreams"
         - "Operation Darkness"
         - "PAC-MAN Championship Edition DX"
@@ -404,6 +423,7 @@ body:
         - "Peggle 2"
         - "Pure"
         - "Ridge Racer 6"
+        - "Rock Band: The Beatles"
         - "Scud Race"
         - "Shank"
         - "Shank 2"
@@ -414,17 +434,22 @@ body:
         - "Silent Hill Homecoming"
         - "Singularity"
         - "Skate 3"
+        - "Sleeping Dogs"
         - "Sonic Adventure 2"
         - "Sonic & All-Stars Racing Transformed"
+        - "Sonic & SEGA All-Stars Racing"
         - "Sonic The Hedgehog (2006)"
         - "Sonic the Hedgehog 4: Episode 1"
         - "Sonic the Hedgehog 4: Episode 2"
         - "Sonic Unleashed"
         - "Space Channel 5: Part 2"
+        - "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled"
+        - "Tekken 6"
         - "Timeshift"
         - "Tony Hawk's Project 8"
         - "Torchlight (liartes)"
         - "Torchlight (GreenSwampDweller)"
+        - "Ultimate Marvel vs Capcom 3"
         - "Ultra Street Fighter IV"
         - "The Witcher 2: Assassins of Kings"
         - "The Witcher 2: Definitive Edition"
@@ -445,6 +470,7 @@ body:
       description: "Only fill this in if you chose Nintendo DS above."
       options:
         - "Metroid Prime: Hunters"
+        - "Sonic Rush"
   - type: dropdown
     id: item_3ds
     attributes:
@@ -476,6 +502,7 @@ body:
         - "Paper Mario (Thorhax)"
         - "Paper Mario (CypherNoodle)"
         - "Perfect Dark"
+        - "Pokémon Stadium Trilogy"
         - "Snowboard Kids 2"
         - "StarCraft64 (gabryboy12-ai)"
         - "StarCraft64 (Thorhax)"
@@ -491,9 +518,9 @@ body:
       label: "Nintendo Gameboy - which game?"
       description: "Only fill this in if you chose Nintendo Gameboy above."
       options:
-        - "Pokemon Gen 1"
-        - "Pokemon Gen 2"
-        - "Pokemon Pinball"
+        - "Pokémon Gen 1"
+        - "Pokémon Gen 2"
+        - "Pokémon Pinball"
   - type: dropdown
     id: item_gba
     attributes:
@@ -505,7 +532,8 @@ body:
         - "Mario Kart: Super Circuit"
         - "Medabots: Rokusho and Metabee"
         - "Metroid: Zero Mission"
-        - "Pokemon: FullDex"
+        - "Pokémon Emerald"
+        - "Pokémon: FullDex"
         - "Sonic Advance"
         - "Sonic Advance 2"
         - "Wario Land 4"
@@ -535,6 +563,7 @@ body:
         - "Mario Party 4"
         - "Metal Gear Solid: The Twin Snakes"
         - "Metroid Prime 2: Echoes"
+        - "Phantasy Star Online Episode I & II Plus"
         - "Sonic Riders"
         - "The SpongeBob SquarePants Movie"
         - "Starfox Adventures"
@@ -667,6 +696,8 @@ body:
         - "Touhou 11: Subterranean Animism"
         - "Touhou 12: Undefined Fantastic Object"
         - "Touhou 15: Legacy of Lunatic Kingdom"
+        - "Touhou 17: Wily Beast and Weakest Creature"
+        - "Touhou 20: Fossilized Wonders"
         - "Touhou Wonderful Waking World"
         - "Ultimate Spider-Man"
         - "Undertale Yellow"
@@ -699,11 +730,19 @@ body:
         - "Ristar"
         - "Tiny Toon Adventures: Buster's Hidden Treasure"
   - type: dropdown
+    id: item_saturn
+    attributes:
+      label: "Sega Saturn - which game?"
+      description: "Only fill this in if you chose Sega Saturn above."
+      options:
+        - "Sonic 3D Blast"
+  - type: dropdown
     id: item_psx
     attributes:
       label: "Sony Playstation - which game?"
       description: "Only fill this in if you chose Sony Playstation above."
       options:
+        - "Castlevania: Symphony of the Night"
         - "Digimon World 3"
         - "Lain"
         - "Ms. PacMan Maze Madness"
@@ -723,9 +762,11 @@ body:
         - "Need for Speed: Hot Pursuit 2"
         - "Rampage: Total Destruction"
         - "Resident Evil Code: Veronica X"
+        - "Resident Evil Outbreak"
         - "Scooby-Doo! Night of 100 Frights"
         - "Shadow of the Colossus"
         - "Sly Cooper"
+        - "Twisted Metal: Black"
   - type: dropdown
     id: item_ps4
     attributes:
@@ -747,6 +788,7 @@ body:
       label: "Sony Playstation Vita - which game?"
       description: "Only fill this in if you chose Sony Playstation Vita above."
       options:
+        - "Dragons Crown Pro"
         - "God of War Collection"
   - type: dropdown
     id: status
