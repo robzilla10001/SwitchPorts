@@ -573,6 +573,7 @@ body:
       label: "Nintendo Wii U - which game?"
       description: "Only fill this in if you chose Nintendo Wii U above."
       options:
+        - "Splinter Cell: Blacklist"
         - "The Legend of Zelda:Wind Waker HD"
   - type: dropdown
     id: item_pc
