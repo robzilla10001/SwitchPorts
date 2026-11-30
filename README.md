@@ -715,6 +715,7 @@ Alphabetized by system  (25)
 ### Nintendo Wii U  
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |  
 | --- | --- | --- | --- | --- | --- |  
+| 🟢 Splinter Cell: Blacklist | 0.5.0 | 30/11/2026 | [itouchdennis/<br>scbl-nx](https://github.com/itouchdennis/scbl-nx) | |  |  
 | The Legend of Zelda:<br>Wind Waker HD | 1.3.0 | 12/11/2026 | [centollOS/<br>SwitchWakerHD](https://github.com/centollOS/SwitchWakerHD) | [Link](https://gbatemp.net/threads/zelda-the-wind-waker-switch-port.685126/) |  |  
 
 - 0/1 Updated 23/11/2026  
