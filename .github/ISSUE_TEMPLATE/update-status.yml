@@ -490,6 +490,7 @@ body:
       options:
         - "Pokemon Gen 1"
         - "Pokemon Gen 2"
+        - "Pokemon Pinball"
   - type: dropdown
     id: item_gba
     attributes:
@@ -504,6 +505,7 @@ body:
         - "Pokemon: FullDex"
         - "Sonic Advance"
         - "Sonic Advance 2"
+        - "Wario Land 4"
   - type: dropdown
     id: item_gbc
     attributes:
