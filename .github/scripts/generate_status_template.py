@@ -40,6 +40,7 @@ CATEGORIES = [
     {"label": "PC", "anchor": "pc", "column": "Game"},
     {"label": "Sega Dreamcast", "anchor": "dc", "column": "Game"},
     {"label": "Sega Genesis (32x contained here also)", "anchor": "gen", "column": "Game"},
+    {"label": "Sega Saturn", "anchor": "saturn", "column": "Game"},
     {"label": "Sony Playstation", "anchor": "psx", "column": "Game"},
     {"label": "Sony Playstation 2", "anchor": "ps2", "column": "Game"},
     {"label": "Sony Playstation 4", "anchor": "ps4", "column": "Game"},
