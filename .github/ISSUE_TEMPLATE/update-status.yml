@@ -83,6 +83,7 @@ body:
       description: "Only fill this in if you chose Android 32bit above."
       options:
         - "Adventure Time: Card Wars"
+        - "Amateur Surgeon 4"
         - "Amazing Spider-Man 2"
         - "Angry Birds Forever"
         - "Angry Birds Space HD"
@@ -119,7 +120,9 @@ body:
         - "Rayman: Fiesta Run"
         - "Samurai II: Vengeance"
         - "Smash Hit"
+        - "SoulCalibur"
         - "Space Hulk"
+        - "SSX"
         - "Steven Universe: Attack the Light"
         - "Sonic & Sega All Stars Racing"
         - "Teen Titans Go!"
@@ -265,6 +268,7 @@ body:
         - "Super Mario World Remastered Plus"
         - "Swordigo"
         - "Team Fortress 2 ReClassic"
+        - "The Simpsons: Tapped Out"
         - "Ticket to Earth"
         - "Total Party Kill"
         - "Valkyrie Profile Lenneth"
@@ -357,6 +361,7 @@ body:
         - "Blue Dragon"
         - "Blur"
         - "The Bourne Conspiracy"
+        - "Call of Duty: Advanced Warfare"
         - "Call of Duty: Black Ops II"
         - "Call of Duty: Modern Warfare 2"
         - "CastleMiner Z"
@@ -378,6 +383,7 @@ body:
         - "Dragon Ball Z: Budokai 3 HD (alexyt2021es)"
         - "Dragon Ball Z: Budokai 3 HD (ramonDias07)"
         - "F.E.A.R."
+        - "FarCry 3"
         - "FarCry 4"
         - "Feeding Frenzy"
         - "Feeding Frenzy 2: Shipwreck Showdown"
@@ -393,6 +399,7 @@ body:
         - "Hexic HD"
         - "Hexic 2"
         - "Ilomilo"
+        - "Import Tuner Challenge"
         - "Kameo: Elements of Power"
         - "Ketsui: Kizuna Jigoku Tachi Extra"
         - "A Kingdom for Keflings"
@@ -475,6 +482,7 @@ body:
       label: "Nintendo 3DS - which game?"
       description: "Only fill this in if you chose Nintendo 3DS above."
       options:
+        - "Kid Icarus: Uprising"
         - "The Legend of Zelda:Ocarina of Time 3D"
         - "Metroid: Samus Returns"
   - type: dropdown
@@ -552,6 +560,8 @@ body:
       description: "Only fill this in if you chose Nintendo GameCube above."
       options:
         - "Animal Crossing"
+        - "F-Zero GX"
+        - "Harvest Moon: Magical Melody"
         - "The Legend of Zelda:Twilight Princess (HayatoG)"
         - "The Legend of Zelda:Twilight Princess (souldbminderr)"
         - "The Legend of Zelda:Twilight Princess (Alexgg1014)"
@@ -563,6 +573,8 @@ body:
         - "Metroid Prime 2: Echoes"
         - "Phantasy Star Online Episode I & II Plus"
         - "Sonic Riders"
+        - "The Lord of the Rings: The Return of the King"
+        - "The Lord of the Rings: The Two Towers"
         - "The SpongeBob SquarePants Movie"
         - "Starfox Adventures"
         - "Super Mario Strikers"
@@ -641,6 +653,7 @@ body:
         - "Harry Potter and the Chamber of Secrets"
         - "Heroes of Might & Magic II"
         - "Heroes of Might & Magic III"
+        - "Heroes of Might and Magic IV"
         - "Insaniquarium"
         - "Jazz Jackrabbit 2"
         - "The Legend of Zelda:Oni Link Begins"
@@ -722,10 +735,11 @@ body:
       description: "Only fill this in if you chose Sega Genesis (32x contained here also) above."
       options:
         - "Arcus Odyssey"
-        - "Virtua Racing Deluxe (32x)"
+        - "Knuckles Chaotix"
         - "Mickey & Donald Collection"
         - "Ristar"
         - "Tiny Toon Adventures: Buster's Hidden Treasure"
+        - "Virtua Racing Deluxe (32x)"
   - type: dropdown
     id: item_saturn
     attributes:
@@ -751,6 +765,7 @@ body:
       label: "Sony Playstation 2 - which game?"
       description: "Only fill this in if you chose Sony Playstation 2 above."
       options:
+        - "Crash Tag Team Racing"
         - "Downhill Domination (marmota94)"
         - "Downhill Domination (alexyt2021es)"
         - "Dragonball Z: Budokai Tenkaichi 3"
