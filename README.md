@@ -462,7 +462,6 @@ Alphabetized by system  (26)
 | Splinter Cell: Pandora Tomorrow | 0.3.7 | 22/11/2026 | [itouchdennis/<br>scpt-nx](https://github.com/itouchdennis/scpt-nx) | |  |  
 | SSX Tricky | 0.1.1 | 22/10/2026 | [DevCrashDay/<br>OpenTrickyNX](https://github.com/DevCrashDay/OpenTrickyNX) | [Link](https://gbatemp.net/threads/ssx-tricky-opentricky-switch-port.687004) |  |  
 | 🟢 SSX 3 | 1.2.0 | 28/11/2026 | [sBananz/<br>SSX3NX](https://github.com/sBananz/SSX3NX) | [Link](https://gbatemp.net/threads/ssx3-native-switch-port.686920) |  |  
-| StarCraft: Ghost | v0.4.0 | 15/11/2026 | [Thorhax/<br>ScGhost-NX](https://github.com/Thorhax/ScGhost-NX) |  |  |
 | Tom and Jerry: War of the Whiskers | 0.94.1 | 02/11/2026 | [JohnJames29/<br>WOTW-NX](https://github.com/JohnJames29/WOTW-NX) | |  |  
 | 🟢 Tony Hawk's Underground 2 | *pre-release* | 28/11/2026 | [ip-xc/<br>thug2-nx](https://github.com/ip-xc/thug2-nx) | |  |  
 
@@ -507,7 +506,7 @@ Alphabetized by system  (26)
 | Dragon Ball Z: Budokai 3 HD (alexyt2021es) | 1.0 | 14/11/2026 | [alexyt2021es/<br>Budokai-NX](https://gitlab.com/alexyt2021es/Budokai-NX/-/blob/main/README_EN.md) | |  |  
 | 🟢 Dragon Ball Z: Budokai 3 HD (ramonDias07) | 0.1.62 | 26/11/2026 | [ramonDias07/<br>Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | [Link](https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/) |  |  
 | F.E.A.R. | v0.2.1 | 06/11/2026 | [infriker/<br>fear-nx](https://github.com/infriker/fear-nx) |  |  | 
-| Far Cry 3 | v1.0.0 | 22/11/2026 | [plv890/<br>F-Cry3-NX](https://github.com/plv890/F-Cry3-NX) |  |  |  
+| FarCry 3 | v1.0.0 | 22/11/2026 | [plv890/<br>F-Cry3-NX](https://github.com/plv890/F-Cry3-NX) |  |  |  
 | FarCry 4 | *pre-release* | 12/11/2026 | [Steammaker212<br>/FC4-NX](https://github.com/Steammaker212/FC4-NX) | |  |  
 | 🟢 Feeding Frenzy | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
 | 🟢 Feeding Frenzy 2: Shipwreck Showdown | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy2-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
