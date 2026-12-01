@@ -439,6 +439,7 @@ Alphabetized by system  (26)
 | FIFA Street | 0.1.0 | 28/10/2026 | [xsaja/<br>street-nx](https://github.com/xsaja/street-nx) | |  |  
 | FIFA Street 2 | 0.1.0 | 09/11/2026 | [xsaja/<br>street2-nx](https://github.com/xsaja/street2-nx) | |  |  
 | Flatout 2 | 0.2.1 | 18/10/2026 | [antoxa2584x/<br>flatout2-sw](https://github.com/antoxa2584x/flatout2-sw) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10924028) |  |  
+| 🟢 Futurama | 1.1.0 | 01/12/2026 | [marmota94/<br>futurama_nx](https://github.com/marmota94/futurama_nx) | |  |  
 | The Godfather | 1.0.2 | 12/11/2026 | [CYBERPUNK20/<br>godfather-nx](https://github.com/CYBERPUNK20/godfather-nx) | [Link](https://gbatemp.net/threads/the-godfather-switch-port.686185/) |  |  
 | 🟢 Halo: Combat Evolved (thelinkin3000) | Build 144 | 29/11/2026 | [thelinkin3000/<br>halo-ce-universal](https://github.com/thelinkin3000/halo-ce-universal) | [Link](https://gbatemp.net/threads/halo-ce-for-switch.684926/#post-10917594) |  |  
 | Halo: Combat Evolved (seamusduncmcgrath) | 1.0.0 | 10/10/2026 | [seamusduncmcgrath/<br>OpenCE-nx](https://github.com/seamusduncmcgrath/OpenCE-nx) | |  |  
