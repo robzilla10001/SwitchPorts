@@ -528,7 +528,6 @@ Alphabetized by system  (26)
 | A Kingdom for Keflings | 1.0.1 | 04/11/2026 | [ChanseyIsTheBest/<br>keflings-nx](https://github.com/ChanseyIsTheBest/keflings-nx) | |  |  
 | The King of Fighters 2002 Unlimited Match | 0.1.2 | 11/11/2026 | [tbittech/<br>kof2002um-nx](https://github.com/tbittech/kof2002um-nx) | |  |  
 | LEGO Batman: The Videogame | 0.1.2 | 18/11/2026 | [surblazer/<br>legobatman-recomp](https://github.com/surblazer/legobatman-recomp) | |  |  
-| 🟢 LEGO Batman 2: DC Super Heroes | 1.0 | 24/11/2026 | [derzhivkurse/<br>lego-batman2-nx](https://github.com/derzhivkurse/lego-batman2-nx) |  |  |
 | Lost Odyssey | 1.2.0 | 12/11/2026 | [Ad0ky/<br>LostOdysseyRecomp](https://github.com/Ad0ky/LostOdysseyRecomp) | [Link](https://gbatemp.net/threads/lost-odyssey-nintendo-switch-port.685442/) |  |  
 | 🟢 Lost Planet 3 | *pre-release* | 30/11/2026 | [ramonDias07/<br>LP3-nx](https://github.com/ramonDias07/LP3-nx) | [Link](https://gbatemp.net/threads/wip-lost-planet-3-for-nintendo-switch-lp3-nx.686895/#post-10956669) |  |  
 | Mass Effect | 0.2.1 | 09/10/2026 | [nebadasSwifty/<br>masseffect-nx](https://github.com/nebadasSwifty/masseffect-nx) | |  |  
@@ -613,8 +612,8 @@ Alphabetized by system  (26)
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | --- | --- | --- | --- | --- | --- |
 | 🟢 Kid Icarus: Uprising | v0.1.2 | 25/11/2026 | [Angle-Brackets/<br>UprisingNX](https://github.com/Angle-Brackets/UprisingNX) |  |  |  
-| Metroid: Samus Returns | 0.6.0 | 11/11/2026 | [FurryLilManChild/<br>MSR-nx](https://github.com/FurryLilManChild/MSR-nx) | |  |  
 | The Legend of Zelda:<br>Ocarina of Time 3D | 0.2.7 | 16/11/2026 | [JohnUzoka/<br>TriAevum-Switch](https://github.com/JohnUzoka/TriAevum-Switch) | |  |  
+| Metroid: Samus Returns | 0.6.0 | 11/11/2026 | [FurryLilManChild/<br>MSR-nx](https://github.com/FurryLilManChild/MSR-nx) | |  |  
 
 - 0/2 updated 30/11/2026  
 ⎯ [Top](#toc) 
