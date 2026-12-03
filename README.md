@@ -582,6 +582,7 @@ Alphabetized by system  (26)
 | Torchlight (GreenSwampDweller) | 1.2.0 | 18/11/2026 | [GreenSwampDweller/<br>torchlight-rekindled](https://github.com/GreenSwampDweller/torchlight-rekindled) | [Link](https://gbatemp.net/threads/torchlight-rekindled-port-of-torchlight-2009-on-switch-android.685627/) |  |  
 | 🟢 Ultimate Marvel vs Capcom 3 | 1.3 | 28/11/2026 | [woerldonz-pixel/<br>UMVC3_NX](https://github.com/woerldonz-pixel/UMVC3_NX) | [Link](https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/) |  |  
 | Ultra Street Fighter IV | 0.8.1 | 25/10/2026 | [Thorhax/<br>usf4-nx](https://github.com/Thorhax/usf4-nx) | |  |  
+| 🟢 Watch Dogs | *pre-release* | 03/12/2026 | [itsv1eds/<br>watchdogs-nx](https://github.com/itsv1eds/watchdogs-nx) | |  |  
 | The Witcher 2: Definitive Edition | 0.2.0 | 20/11/2026 | [recomp-nx/<br>tw2de_nx](https://github.com/recomp-nx/tw2de_nx) | |  |  
 | 🟢 X-Men Origins: Wolverine - Uncaged Edition | 0.1.34s | 28/11/2026 | [ramonDias07/<br>XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | [Link](https://gbatemp.net/threads/release-x-men-origins-wolverine-for-nintendo-switch-xmow-nx.686816/) |  |  
 | 🟢 Zuma | 1.0.2 | 24/11/2026 | [ChanseyIsTheBest/<br>zuma-nx](https://github.com/ChanseyIsTheBest/zuma-nx) | [Link](https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/) |  |  
