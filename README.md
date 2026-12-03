@@ -522,6 +522,7 @@ Alphabetized by system  (26)
 | Hexic HD | 1.0.0 | 04/11/2026 | [ChanseyIsTheBest/<br>hexichd-nx](https://github.com/ChanseyIsTheBest/hexichd-nx) | [Link](https://gbatemp.net/threads/hexic-hd-hexic-2-switch-port.686206/) |  |  
 | Hexic 2 | 1.0.1 | 04/11/2026| [ChanseyIsTheBest/<br>hexic2-nx](https://github.com/ChanseyIsTheBest/hexic2-nx) | [Link](https://gbatemp.net/threads/hexic-hd-hexic-2-switch-port.686206/) |  |  
 | 🟢 Ilomilo | 1.0.0 | 25/11/2026 | [ChanseyIsTheBest/<br>ilomilo-nx](https://github.com/ChanseyIsTheBest/ilomilo-nx) | [Link](https://gbatemp.net/threads/ilomilo-360-ver-switch-port.686923/) |  |  
+| 🟢 Just Cause 2 | p030 | 01/12/2026 | [Vasin228/<br>jc2nx](https://github.com/Vasin228/jc2nx) | | 🟧 |  
 | 🟢 Import Tuner Challenge | v0.5.0 | 29/11/2026 | [EN07Z/<br>itc-nx](https://github.com/EN07Z/itc-nx) |  |  |  
 | Kameo: Elements of Power | 1.0.1 | 04/11/2026 | [ChanseyIsTheBest/<br>kameo-nx](https://github.com/ChanseyIsTheBest/kameo-nx) | [Link](https://gbatemp.net/threads/kameo-elements-of-power-switch-port.686207/) |  |  
 | Ketsui: Kizuna Jigoku Tachi Extra | 1.0.0 | 28/10/2026 | [ChanseyIsTheBest/<br>ketsui-nx](https://github.com/ChanseyIsTheBest/ketsui-nx) | [Link](https://gbatemp.net/threads/ketsui-xbox-360-ver-switch-port.685938/) |  |  
