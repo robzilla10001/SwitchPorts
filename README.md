@@ -511,8 +511,9 @@ Alphabetized by system  (26)
 | FarCry 4 | *pre-release* | 12/11/2026 | [Steammaker212<br>/FC4-NX](https://github.com/Steammaker212/FC4-NX) | |  |  
 | 🟢 Feeding Frenzy | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
 | 🟢 Feeding Frenzy 2: Shipwreck Showdown | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy2-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
-| Final Fantasy XIII | 1.0.1 | 20/11/2026 | [recomp-nx/<br>fnxf_xiii](https://github.com/recomp-nx/fnxf_xiii) | |  |  
+| Final Fantasy XIII | 1.0.1 | 20/11/2026 | [recomp-nx/<br>fnxf_xiii](https://github.com/recomp-nx/fnxf_xiii) | | ✳️ |  
 | Final Fantasy XIII-2 | 1.1.1 | 19/11/2026 | [BlackDes1/<br>FFXIII-2-NX](https://github.com/BlackDes1/FFXIII-2-NX) | |  |  
+| 🟢 | 1.0.0 | 03/12/2026 | [recomp-nx/<br>fnxf_xiii-2](https://github.com/recomp-nx/fnxf_xiii-2) | | ✳️ |  
 | 🟢 Gears of War | 1.0.0 | 28/11/2026 | [StevensND/<br>Gears-NX](https://github.com/StevensND/Gears-NX) | [Link](https://gbatemp.net/threads/release-gears-nx-gears-of-war-1-xbox-360-recomp-to-nintendo-switch.687065/) |  |  
 | Gears of War 2 | 1.1.0 | 07/11/2026 | [VasilkovND/<br>gears2-nx](https://github.com/VasilkovND/gears2-nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10934260) |  |  
 | Grand Theft Auto IV | v35 | 23/10/2026 | [kabba536/<br>Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch](https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10939691) |  |  
@@ -583,7 +584,7 @@ Alphabetized by system  (26)
 | 🟢 Ultimate Marvel vs Capcom 3 | 1.3 | 28/11/2026 | [woerldonz-pixel/<br>UMVC3_NX](https://github.com/woerldonz-pixel/UMVC3_NX) | [Link](https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/) |  |  
 | Ultra Street Fighter IV | 0.8.1 | 25/10/2026 | [Thorhax/<br>usf4-nx](https://github.com/Thorhax/usf4-nx) | |  |  
 | 🟢 Watch Dogs | *pre-release* | 03/12/2026 | [itsv1eds/<br>watchdogs-nx](https://github.com/itsv1eds/watchdogs-nx) | |  |  
-| The Witcher 2: Definitive Edition | 0.2.0 | 20/11/2026 | [recomp-nx/<br>tw2de_nx](https://github.com/recomp-nx/tw2de_nx) | |  |  
+| The Witcher 2: Definitive Edition | 0.2.0 | 20/11/2026 | [recomp-nx/<br>tw2de_nx](https://github.com/recomp-nx/tw2de_nx) | | 🟩 |  
 | 🟢 X-Men Origins: Wolverine - Uncaged Edition | 0.1.34s | 28/11/2026 | [ramonDias07/<br>XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | [Link](https://gbatemp.net/threads/release-x-men-origins-wolverine-for-nintendo-switch-xmow-nx.686816/) |  |  
 | 🟢 Zuma | 1.0.2 | 24/11/2026 | [ChanseyIsTheBest/<br>zuma-nx](https://github.com/ChanseyIsTheBest/zuma-nx) | [Link](https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/) |  |  
 | 🟢 Zuma's Revenge | 1.0.2 | 25/11/2026 | [ChanseyIsTheBest/<br>zumasrevenge-nx](https://github.com/ChanseyIsTheBest/zumasrevenge-nx) | [Link](https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/) |  |  
