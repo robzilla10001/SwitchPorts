@@ -586,7 +586,7 @@ Alphabetized by system  (26)
 | 🟢 Zuma | 1.0.2 | 24/11/2026 | [ChanseyIsTheBest/<br>zuma-nx](https://github.com/ChanseyIsTheBest/zuma-nx) | [Link](https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/) |  |  
 | 🟢 Zuma's Revenge | 1.0.2 | 25/11/2026 | [ChanseyIsTheBest/<br>zumasrevenge-nx](https://github.com/ChanseyIsTheBest/zumasrevenge-nx) | [Link](https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/) |  |  
 
-- 34/110 updated 03/12/2026  
+- 34/109 updated 30/11/2026  
 ⎯ [Top](#toc)
 
 <a id="pce"></a>  
