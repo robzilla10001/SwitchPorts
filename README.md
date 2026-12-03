@@ -446,7 +446,7 @@ Alphabetized by system  (26)
 | Ice Age 2: The Meltdown | 0.3.2 | 02/11/2026 | [Meluxz/<br>iceage2-sw](https://github.com/Meluxz/iceage2-sw) | |  |  
 | Jet Set Radio Future | 0.5.6 | 21/11/2026 | [Eladerino/<br>JetSetRadioFuture-Unleashed-NX](https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX) | |  |  
 | Madagascar | 0.1.8 | 12/11/2026 | [gerisson1996/<br>MADAGASCAR-NX-PORT](https://github.com/gerisson1996/MADAGASCAR-NX-PORT) | |  |  
-| Manhunt | 1.0.0 | 20/11/2026 | [marmota94/<br>manhunt1_nx](https://github.com/marmota94/manhunt1_nx) | |  |  
+| Manhunt | 1.2.0 | 02/12/2026 | [marmota94/<br>manhunt1_nx](https://github.com/marmota94/manhunt1_nx) | |  |  
 | 🟢 Mortal Kombat: Shaolin Monks | 0.5.0 | 23/11/2026 | [Thorhax/<br>ShaolinMonks-NX](https://github.com/Thorhax/ShaolinMonks-NX) | |  |  
 | MVP Baseball '05 | 0.2.0 | 27/10/2026 | [xsaja/<br>mvp-nx](https://github.com/xsaja/mvp-nx) | [Link](https://gbatemp.net/threads/mvp-baseball-05-xbox-switch-port.686056/) |  |  
 | 🟢 NBA Street: Vol 2 | 1.1.2 | 28/11/2026 | [sBananz/<br>STREETV2-NX](https://github.com/sBananz/STREETV2-NX) | [Link](https://gbatemp.net/threads/streetv2-nx-nba-street-v2-native-switch-port.686932/unread) |  |  
