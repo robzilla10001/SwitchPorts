@@ -892,6 +892,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | 🟢 Knuckles Chaotix | 1.0.3 | 24/11/2026 | [Thorhax/<br>ChaotixRecompiled](https://github.com/Thorhax/ChaotixRecompiled) | |  | 
 | Mickey & Donald Collection | 1.1.2 | 17/11/2026 | [simplePsyduck/<br>MickeyAndDonaldCollection-NX](https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX) | [Link](https://gbatemp.net/threads/mickey-donald-collection-castle-of-illusion-quackshot-world-of-illusion.686415/) |  |  
 | Ristar | beta-v1 | 17/11/2026 | [simplePsyduck/<br>Ristar_nx](https://github.com/simplePsyduck/Ristar_nx) |  |  | 
+| Sonic 3 & Knuckles | v26.03.28.0-switch-rel2 | 21/09/2026 | [fm360/<br>sonic3air](https://github.com/fm360/sonic3air) |  |  | 
 | Tiny Toon Adventures: Buster's Hidden Treasure | v1.0 | 17/11/2026 | [simplePsyduck/<br>BustersHiddenTreasure-NX](https://github.com/simplePsyduck/BustersHiddenTreasure-NX) |  |  |
 | Virtua Racing Deluxe (32x) | 1.0.0 | 02/10/2026 | [Thorhax/<br>sega-vr-disasm](https://github.com/Thorhax/sega-vr-disasm) | |  |  
 
