@@ -633,12 +633,13 @@ Alphabetized by system  (26)
 | Donkey Kong 64 | 1.1.2 | 11/10/2026 | [Trinalord777/<br>DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) | [Link](https://gbatemp.net/threads/dk64-reconkgpiled-nx-port.685111/) |  |  
 | F-Zero X | 1.0.1 | 14/08/2026 | [PalindromicBreadLoaf/<br>NX-Diffuser](https://github.com/PalindromicBreadLoaf/NX-Diffuser) | |  |  
 | GoldenEye 007 | 0.4.0 | 21/11/2026 | [christphe/<br>project-dam-nx](https://github.com/christphe/project-dam-nx) | |  | 
+| 🟢 Jet Force Gemini | 1.0.0-alpha.1 | 08/12/2026 | [guiwege/<br>jetforcegemini-nx](https://github.com/guiwege/jetforcegemini-nx) | |  |  
 | The Legend of Zelda:<br>Majora's Mask (YoshiCrystal9) | 4.0.0 nx | 30/01/2026 | [YoshiCrystal9/<br>2ship2harkinian-Switch](https://github.com/YoshiCrystal9/2ship2harkinian-Switch/) | [Link](https://gbatemp.net/threads/majoras-mask-switch-port-2ship-2harkinian.667996/) |  |  
 | The Legend of Zelda:<br>Majora's Mask (reflex909) | 5.0.1 v3 | 03/09/2026 | [reflex909/<br>2ship2harkinian-Switch](https://github.com/reflex909/2ship2harkinian-Switch) | [Link](https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/) |  |  
 | The Legened of Zelda:<br>Ocarina of Time | 9.3.1-nx3 | 15/11/2026 | [timschneeb/<br>Shipwright-Switch](https://github.com/timschneeb/Shipwright-Switch/) | [Link](https://gbatemp.net/threads/ocarina-of-time-switch-port-ship-of-harkinian.630367/) |  |  
 | Mario Kart 64 | 1.0.0 | 24/02/2026 | [HarbourMasters/<br>SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart/) | [Link](https://gbatemp.net/threads/mario-kart-64-nintendo-switch-port.672589/) |  |  
 | Mega Man 64 | 0.9.1 | 22/10/2026 | [adumah/<br>MegaMan64Recomp-NX](https://github.com/adumah/MegaMan64Recomp-NX) | |  |  
-| 🟢 Mystical Ninja Starring Goemon | 1.1.1-alpha.1 | 29/11/2026 | [guiwege/<br>goemon64recomp-nx](https://github.com/guiwege/goemon64recomp-nx) | |  |  
+| 🟢 Mystical Ninja Starring Goemon | 1.3.1-alpha.1 | 05/12/2026 | [guiwege/<br>goemon64recomp-nx](https://github.com/guiwege/goemon64recomp-nx) | |  |  
 | Paper Mario (Thorhax) | 1.0.2 | 01/10/2026 | [Thorhax/<br>PaperBoat-NX-Modern](https://github.com/Thorhax/PaperBoat-NX-Modern) | |  |  
 | Paper Mario (CypherNoodle) | 1.0.2 | 28/09/2026 | [CypherNoodle/<br>PaperBoat-nx](https://github.com/CypherNoodle/PaperBoat-nx) | |  |  
 | Perfect Dark | ??? | 13/08/2026 | [perfect-dark-pc-port/<br>perfect-dark](https://github.com/perfect-dark-pc-port/perfect_dark/) | [Link](https://gbatemp.net/threads/perfect-dark-switch-port.663322/) |  |  
