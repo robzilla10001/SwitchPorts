@@ -934,6 +934,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Downhill Domination (alexyt2021es) | 1.0 | 15/11/2026 | [alexyt2021es/<br>Downhill-NX](https://gitlab.com/alexyt2021es/Downhill-NX/-/blob/main/README_EN.md) | |  |  
 | 🟢 Dragonball Z: Budokai Tenkaichi 3 | 2.1 | 29/11/2026 | [alexyt2021es/<br>DBT-NX](https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md) | |  |  
 | 🟢 Dragonball Z: Budokai Tenkaichi 4 | 1.3 | 29/11/2026 | [alexyt2021es/<br>Tenkaichi4-NX](https://gitlab.com/alexyt2021es/Tenkaichi4-NX/-/blob/main/README_EN.md) | |  |  
+| 🟢 Grand Theft Auto: Vice City Stories | 0.1.0 | 09/12/2026 | [unlimited6204/<br>vcs_nx](https://github.com/unlimited6204/vcs_nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10964005) |  |  
 | 🟢 Jak and Daxter Trilogy | 1.1.4-beta | 23/11/2026 | [fildicio/<br>jak-project-switch](https://github.com/fildicio/jak-project-switch) | [Link](https://gbatemp.net/threads/opengoal-port-on-nintendo-switch.684945/) |  |  
 | Need for Speed: Hot Pursuit 2 | 1.0 | 18/11/2026 | [HDErick/<br>NFSHP2_Switch_Port](https://github.com/HDErick/NFSHP2_Switch_Port) | |  |  
 | Rampage: Total Destruction | 1.2.8 | 11/11/2026 | [jjmhalew/<br>RampageRE](https://github.com/jjmhalew/RampageRE) | [Link](https://gbatemp.net/threads/rampage-total-destruction-port-with-optional-content-from-wii.685951/) |  |  
@@ -944,7 +945,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | 🟢 Sly Cooper | 0.4.165 | 29/11/2026 | [FridiNaTor1/<br>SafeHouse](https://github.com/FridiNaTor1/SafeHouse) | |  |    
 | 🟢 Twisted Metal: Black | 1.0.0 | 23/11/2026 | [alexyt2021es/<br>TMB-NX](https://gitlab.com/alexyt2021es/TMB-NX) | |  |  
 
-- 8/13 updated 30/11/2026  
+- 9/14 updated 30/11/2026  
 ⎯ [Top](#toc)
 
 <a id="ps4"></a>  
