@@ -532,6 +532,7 @@ Alphabetized by system  (26)
 | LEGO Batman: The Videogame | 0.1.2 | 18/11/2026 | [surblazer/<br>legobatman-recomp](https://github.com/surblazer/legobatman-recomp) | |  |  
 | Lost Odyssey | 1.2.0 | 12/11/2026 | [Ad0ky/<br>LostOdysseyRecomp](https://github.com/Ad0ky/LostOdysseyRecomp) | [Link](https://gbatemp.net/threads/lost-odyssey-nintendo-switch-port.685442/) |  |  
 | 🟢 Lost Planet 3 | *pre-release* | 30/11/2026 | [ramonDias07/<br>LP3-nx](https://github.com/ramonDias07/LP3-nx) | [Link](https://gbatemp.net/threads/wip-lost-planet-3-for-nintendo-switch-lp3-nx.686895/#post-10956669) |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers (2009) | 1.1.0 | 09/12/2026 | [IgnacioLeivaP/<br>m09-nx](https://github.com/IgnacioLeivaP/m09-nx) | |  |  
 | 🟢 Magic: The Gathering - Duels of the Planeswalkers 2012 | 1.1.1 | 06/12/2026 | [IgnacioLeivaP/<br>m12-nx](https://github.com/IgnacioLeivaP/m12-nx) | |  |  
 | 🟢 Magic: The Gathering - Duels of the Planeswalkers 2013 | 1.1.1 | 06/12/2026 | [IgnacioLeivaP/<br>m13-nx](https://github.com/IgnacioLeivaP/m13-nx) | |  |  
 | 🟢 Magic: The Gathering - Duels of the Planeswalkers 2014 | 1.0.1 | 06/12/2026 | [IgnacioLeivaP/<br>m14-nx](https://github.com/IgnacioLeivaP/m14-nx) | |  |  
