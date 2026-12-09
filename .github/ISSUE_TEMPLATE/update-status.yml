@@ -20,6 +20,7 @@ body:
         - "Microsoft Xbox"
         - "Microsoft Xbox 360"
         - "NEC PC Engine (TurboGrafx-16)"
+        - "Neo Geo Pocket Color"
         - "Nintendo DS"
         - "Nintendo 3DS"
         - "Nintendo 64"
@@ -497,6 +498,13 @@ body:
       description: "Only fill this in if you chose NEC PC Engine (TurboGrafx-16) above."
       options:
         - "Castlevania: Rondo of Blood"
+  - type: dropdown
+    id: item_ngc
+    attributes:
+      label: "Neo Geo Pocket Color - which game?"
+      description: "Only fill this in if you chose Neo Geo Pocket Color above."
+      options:
+        - "Sonic the Hedgehog: Pocket Adventure"
   - type: dropdown
     id: item_nds
     attributes:
