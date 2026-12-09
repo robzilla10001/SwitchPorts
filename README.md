@@ -576,7 +576,7 @@ Alphabetized by system  (26)
 | Space Channel 5: Part 2 | 1.1.0 | 18/10/2026 | [BiroGrafx/<br>sc5p2-nx](https://github.com/BiroGrafx/sc5p2-nx) | [Link](https://gbatemp.net/threads/space-channel-5-part-2-switch-port.685536/) |  |  
 | Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled | 0.1.1 | 19/11/2026 | [rashevskyv/<br>tmnt-turtles-in-time-reshelled-recompiled](https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled/tree/switch-port) | [Link](https://gbatemp.net/threads/tmnt-turtles-in-time-re-shelled-for-switch-xbox-360-static-recompilation-nro.686712/) |  |  
 | 🟢 Tekken 6 | 1.0.1 | 27/11/2026 | [xsaja/<br>tekken6-nx](https://github.com/xsaja/tekken6-nx) | |  |  
-| Timeshift | *released* | 25/11/2026 | [Vasin228/<br>timeshift-nx](https://github.com/Vasin228/timeshift-nx) | | 🟩 |
+| Timeshift | *released* | 25/11/2026 | [Vasin228/<br>timeshift-nx](https://github.com/Vasin228/timeshift-nx) | | ✳️ |
 | Tony Hawk's Project 8 | 1.0.0 | 01/10/2026 | [R-drg/<br>project8-sw](https://github.com/R-drg/project8-sw) | |  |  
 | Torchlight (liartes) | 1.0.6 | 18/11/2026 | [liartes/<br>torchlight-nx](https://github.com/liartes/torchlight-nx) | |  |  
 | Torchlight (GreenSwampDweller) | 1.2.0 | 18/11/2026 | [GreenSwampDweller/<br>torchlight-rekindled](https://github.com/GreenSwampDweller/torchlight-rekindled) | [Link](https://gbatemp.net/threads/torchlight-rekindled-port-of-torchlight-2009-on-switch-android.685627/) |  |  
