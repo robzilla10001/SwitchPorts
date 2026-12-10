@@ -458,6 +458,7 @@ Alphabetized by system  (27)
 | Halo: Combat Evolved (seamusduncmcgrath) | 1.0.0 | 10/10/2026 | [seamusduncmcgrath/<br>OpenCE-nx](https://github.com/seamusduncmcgrath/OpenCE-nx) | |  |  
 | Ice Age 2: The Meltdown | 0.3.2 | 02/11/2026 | [Meluxz/<br>iceage2-sw](https://github.com/Meluxz/iceage2-sw) | |  |  
 | 🟢 Jet Set Radio Future | 0.5.7 | 30/11/2026 | [Eladerino/<br>JetSetRadioFuture-Unleashed-NX](https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX) | |  |  
+| 🟢 Kung Fu Chaos | 0.6.3 | 10/12/2026 | [OutlastCode/<br>Kung-Fu-Chaos-SwitchPort](https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort) | |  |  
 | Madagascar | 0.1.8 | 12/11/2026 | [gerisson1996/<br>MADAGASCAR-NX-PORT](https://github.com/gerisson1996/MADAGASCAR-NX-PORT) | |  |  
 | 🟢 Manhunt | 1.2.0 | 01/12/2026 | [marmota94/<br>manhunt1_nx](https://github.com/marmota94/manhunt1_nx) | |  |  
 | Mortal Kombat: Shaolin Monks | 0.5.0 | 23/11/2026 | [Thorhax/<br>ShaolinMonks-NX](https://github.com/Thorhax/ShaolinMonks-NX) | |  |  
@@ -586,6 +587,7 @@ Alphabetized by system  (27)
 | Peggle | 1.0.3 | 24/11/2026 | [ChanseyIsTheBest/<br>peggle1-nx](https://github.com/ChanseyIsTheBest/peggle1-nx) | |  |  
 | Peggle 2 | 1.0.2 | 22/10/2026 | [ChanseyIsTheBest/<br>peggle2-nx](https://github.com/ChanseyIsTheBest/peggle2-nx) | [Link](https://gbatemp.net/threads/peggle-2-switch-port.685349/) |  |  
 | 🟢 Project Gotham Racing 3 | 1.0.0 | 03/12/2026 | [ChanseyIsTheBest/<BR>pgr3-nx](https://github.com/ChanseyIsTheBest/pgr3-nx) | [Link](https://gbatemp.net/threads/project-gotham-racing-3-switch-port.687205/) |  |  
+| 🟢 Prototype | 1.2.0 | 10/12/2026 | [lemasterxar5/<br>blacklight_reswitch](https://github.com/lemasterxar5/blacklight_reswitch) | |  |  
 | Pure | 0.25 | 12/11/2026 | [cznn999/<br>pure-nx](https://github.com/cznn999/pure-nx) | [Link](https://gbatemp.net/threads/release-pure-2008-xbox-360-nintendo-switch-native-port.686407/) |  |  
 | 🟢 Ridge Racer 6 | 1.0.3.1 | 02/12/2026 | [ChanseyIsTheBest/<br>rr6-nx](https://github.com/ChanseyIsTheBest/rr6-nx) | |  |  
 | Rock Band: The Beatles | 1.0.0 | 27/11/2026 | [SantiBros/<br>Pepperland-NX](https://github.com/SantiBros/Pepperland-NX) | |  |  
@@ -649,7 +651,7 @@ Alphabetized by system  (27)
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | --- | --- | --- | --- | --- | --- |
 | 🟢 The Legend of Zelda:<br>Phantom Hourglass | 0.2.0 | 07/12/2026 | [Eladerino/<br>phantom-tracks-nx](https://github.com/Eladerino/phantom-tracks-nx) | |  |  
-| 🟢 Mario Kart DS | 1.0.0 | 09/12/2026 | [xflipperkast/<br>MKDS_RE_NX](https://github.com/xflipperkast/MKDS_RE_NX) | [Link](https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/) |  |  
+| 🟢 Mario Kart DS | 1.0.1 | 10/12/2026 | [xflipperkast/<br>MKDS_RE_NX](https://github.com/xflipperkast/MKDS_RE_NX) | [Link](https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/) |  |  
 | Metroid Prime: Hunters | 0.5.0 | 09/11/2026 | [FurryLilManChild/<br>MPH-nx](https://github.com/FurryLilManChild/MPH-nx) | |  |  
 | Sonic Rush | 0.5.0 | 23/11/2026 | [FurryLilManChild/<br>SonicRush-nx](https://github.com/FurryLilManChild/SonicRush-nx) | |  |  
 
@@ -832,7 +834,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Alien vs. Predator: Gold | v2026-nx | 13/09/2026 | [Thorhax/<br>AvP-Gold-NX-Modern](https://github.com/Thorhax/AvP-Gold-NX-Modern) | |  |  
 | Atomic Bomberman | 1.0.8 | 31/10/2026 | [rashevskyv/<br>atomic-bomberman](https://github.com/rashevskyv/atomic-bomberman) | [Link](https://gbatemp.net/threads/atomic-bomberman-for-switch.685994/) |  |  
 | 🟢 Barnyard | 0.90.0 | 07/12/2026 | [JohnJames29/<br>Barnyard-NX](https://github.com/JohnJames29/Barnyard-NX) | |  |  
-| 🟢 Beat Banger | 7.4.0 | 08/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | |  |  
+| 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | |  |  
 | 🟢 The Binding of Isaac: Repentance+ | 0.2.5 | 01/12/2026 | [antoniotorres02/<br>isaac-switch-native](https://github.com/antoniotorres02/isaac-switch-native) | [Link](https://gbatemp.net/threads/binding-of-isaac-repentance-port.685733/) |  |  
 | Black & White | 0.4.0 | 27/10/2026 | [gitgarage/<br>openblack](https://github.com/gitgarage/openblack) | [Link](https://gbatemp.net/threads/release-openblack-for-switch-black-white-2001-on-nintendo-switch.685558/) |  |  
 | 🟢 Buckshot Roulette | 1.0.0 | 04/12/2026 | [HolyJoey/<br>buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | |  |  
