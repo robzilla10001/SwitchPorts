@@ -469,6 +469,7 @@ Alphabetized by system  (27)
 | Need for Speed: Underground 2 | 0.5.13 | 18/10/2026 | [antoxa2584x/<br>nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10916795) |  |  
 | Poker Smash | 1.0.0 | 26/11/2026 | [ChanseyIsTheBest/<br>pokersmash-nx](https://github.com/ChanseyIsTheBest/pokersmash-nx) | |  |  
 | 🟢 Prince of Persia: Sands of Time | 1.1 | 09/12/2026 | [barelyagamer/<br>rePOP-Switch](https://github.com/barelyagamer/rePOP-Switch) | |  |  
+| 🟢 Psi-Ops: The Mindgate Conspiracy | 0.1.0 | 08/12/2026 | [ModSeS/<br>Psi-Ops-Switch](https://github.com/ModSeS/Psi-Ops-Switch) | |  |  
 | Shadow the Hedgehog | 0.5.0 | 19/11/2026 | [FurryLilManChild/<br>Shadow-nx](https://github.com/FurryLilManChild/Shadow-nx) | |  |  
 | Sonic Heroes | 0.5.0 | 14/11/2026 | [FurryLilManChild/<br>sheroes-nx](https://github.com/FurryLilManChild/sheroes-nx) | |  |  
 | Soulcalibur II | 0.5.0 | 20/11/2026 | [markaurel13/<br>soulcalibur2-nx](https://github.com/markaurel13/soulcalibur2-nx) | [Link](https://gbatemp.net/threads/soulcalibur-ii-for-nintendo-switch-includes-all-the-console-exclusive-characters-switch-port.686581/) |  |  
@@ -527,6 +528,7 @@ Alphabetized by system  (27)
 | Dragon Ball Z: Budokai 3 HD (ramonDias07) | 0.1.62 | 26/11/2026 | [ramonDias07/<br>Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | [Link](https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/) |  |  
 | 🟢 Dungeon Defenders | 0.1.0 | 03/12/2026 | [Zumoly/<br>dungeon-defenders-nx](https://github.com/Zumoly/dungeon-defenders-nx) | |  |  
 | F.E.A.R. | v0.2.1 | 06/11/2026 | [infriker/<br>fear-nx](https://github.com/infriker/fear-nx) |  |  |  
+| 🟢 Fallout 3 (YottaImoto) | 1.0.0 | 07/12/2026 | [YottaImoto/<br>F3NX](https://github.com/YottaImoto/F3NX) | |  |  
 | 🟢 Fallout: New Vegas | 1.0 | 03/12/2026 | [CypherNoodle/FNV-NX](https://github.com/CypherNoodle/FNV-NX) | [Link](https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/) |  |  
 | 🟢 FarCry 3 | v1.5 | 08/12/2026 | [plv890/<br>F-Cry3-NX](https://github.com/plv890/F-Cry3-NX) |  |  |  
 | FarCry 4 | *pre-release* | 12/11/2026 | [Steammaker212<br>/FC4-NX](https://github.com/Steammaker212/FC4-NX) | |  |  
@@ -557,6 +559,11 @@ Alphabetized by system  (27)
 | Lost Odyssey | 1.2.0 | 12/11/2026 | [Ad0ky/<br>LostOdysseyRecomp](https://github.com/Ad0ky/LostOdysseyRecomp) | [Link](https://gbatemp.net/threads/lost-odyssey-nintendo-switch-port.685442/) |  |  
 | 🟢 Lost Planet 3 | 0.3 | 08/12/2026 | [ramonDias07/<br>LP3-nx](https://github.com/ramonDias07/LP3-nx) | [Link](https://gbatemp.net/threads/wip-lost-planet-3-for-nintendo-switch-lp3-nx.686895/#post-10956669) |  |  
 | 🟢 Madagascar: Escape 2 Africa | 1.0.2 | 04/12/2026 | [JohnJames29/<br>ME2A-NX](https://github.com/JohnJames29/ME2A-NX) | |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers 2009 | 1.1.0 | 09/12/2026 | [IgnacioLeivaP/<br>m09-nx](https://github.com/IgnacioLeivaP/m09-nx) | |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers 2012 | 1.1.1 | 06/12/2026 | [IgnacioLeivaP/<br>m12-nx](https://github.com/IgnacioLeivaP/m12-nx) | |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers 2013 | 1.1.1 | 06/12/2026 | [IgnacioLeivaP/<br>m13-nx](https://github.com/IgnacioLeivaP/m13-nx) | |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers 2014 | 1.0.1 | 06/12/2026 | [IgnacioLeivaP/<br>m14-nx](https://github.com/IgnacioLeivaP/m14-nx) | |  |  
+| 🟢 Magic: The Gathering - Duels of the Planeswalkers 2015 | 1.1.1 | 06/12/2026 | [IgnacioLeivaP/<br>m15-nx](https://github.com/IgnacioLeivaP/m15-nx) | |  |  
 | Mass Effect | 0.2.1 | 09/10/2026 | [nebadasSwifty/<br>masseffect-nx](https://github.com/nebadasSwifty/masseffect-nx) | |  |  
 | 🟢 Mass Effect 2 | *pre-release* | 04/12/2026 | [VibePorter/<br>Lazarus](https://github.com/VibePorter/Lazarus) | [Link](https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/) |  |  
 | 🟢 Max Payne 3 | *released* | 06/12/2026 | [VasilkovND/<br>mp3-nx](https://github.com/VasilkovND/mp3-nx) | |  |  
@@ -571,6 +578,7 @@ Alphabetized by system  (27)
 | 🟢 Need for Speed: Carbon (Kaays) | 1.0.1 | 04/12/2026 | [Kaays/<br>nfscarbon-nx](https://github.com/Kaays/nfscarbon-nx) | | 🟩 |  
 | Need for Speed: Carbon (zofo007) | 1.1.0 | 29/10/2026 | [zofo007/<br>NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | |  |  
 | Need for Speed: Most Wanted | 1.0.0 | 27/09/2026 | [StevensND/<br>nfsmw-nx](https://github.com/StevensND/nfsmw-nx) | [Link](https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/) |  |  
+| 🟢 Need for Speed: ProStreet (Wivi2013) | 0.10.6 Beta | 08/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
 | 🟢 NieR Gestalt | 1.0.3 | 09/12/2026 | [LoLrD/<br>nier-nx](https://github.com/LoLrD/nier-nx) | [Link](https://gbatemp.net/threads/nier-gestalt-xbox-360-native-port-for-switch.686902/) |  |  
 | Nights into Dreams | 1.0.3 | 23/11/2026 | [ChanseyIsTheBest/<br>nights-nx](https://github.com/ChanseyIsTheBest/nights-nx) | [Link](https://gbatemp.net/threads/nights-into-dreams-xbox-360-ver-switch-port.685961/unread) |  |  
 | Operation Darkness | 1.0.0 | 13/11/2026 | [liartes/<br>operation-darkness-nx](https://github.com/liartes/operation-darkness-nx) | |  |  
@@ -590,7 +598,7 @@ Alphabetized by system  (27)
 | Silent Hill Downpour | 0.3.0 | 26/10/2026 | [fungalspores/<br>silent-hill-downpour-switch](https://github.com/fungalspores/silent-hill-downpour-switch) |  |  | 
 | Silent Hill Homecoming | 1.1 | 13/11/2026 | [gerisson1996/<br>SHH-NX-PORT](https://github.com/gerisson1996/SHH-NX-PORT) | [Link](https://gbatemp.net/threads/release-silent-hill-homecoming-nx-v1-0-native-switch-port-of-silent-hill-homecoming-via-static-recompilation.686040/) |  |  
 | Singularity | 1.0.1 | 22/11/2026 | [panalexeu/<br>singularity-nx](https://github.com/panalexeu/singularity-nx) | |  |  
-| Skate 3 | 0.1.5 | 30/10/2026 | [JohnUzoka/<br>skate-3-rust-engine](https://github.com/JohnUzoka/skate-3-rust-engine) | |  |  
+| Skate 3 | 0.1.5 | 30/10/2026 | [JohnUzoka/<br>skate-3-rust-engine](https://github.com/JohnUzoka/skate-3-rust-engine) | | ✳️ |  
 | 🟢 Sleeping Dogs | 1.0.6 | 02/12/2026 | [BanhMi93P/<br>sleeping-dogs-nx](https://github.com/BanhMi93P/sleeping-dogs-nx) | |  |  
 | Sonic Adventure 2 | 1.0.8 | 24/11/2026 | [ChanseyIsTheBest/<br>sa2-nx](https://github.com/ChanseyIsTheBest/sa2-nx) | [Link](https://gbatemp.net/threads/sonic-adventure-2-xbox-360-ver-switch-port.685092/) |  |  
 | Sonic & All-Stars Racing Transformed | 1.0.1 | 23/11/2026 | [ChanseyIsTheBest/<br>sasrt-nx](https://github.com/ChanseyIsTheBest/sasrt-nx) | [Link](https://gbatemp.net/threads/sonic-all-stars-racing-transformed-xbox-360-ver-switch-port.686820/unread) |  |  
@@ -671,6 +679,7 @@ Alphabetized by system  (27)
 | Diddy Kong Racing | 1.2.1 | 12/08/2026 | [boraeskicioglu/<br>goldenballoon_nx](https://github.com/boraeskicioglu/goldenballoon_nx) | [Link](https://gbatemp.net/threads/diddy-kong-racing-golden-balloon-switch-port.683670/) |  |  
 | Donkey Kong 64 | 1.1.2 | 11/10/2026 | [Trinalord777/<br>DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) | [Link](https://gbatemp.net/threads/dk64-reconkgpiled-nx-port.685111/) |  |  
 | F-Zero X | 1.0.1 | 14/08/2026 | [PalindromicBreadLoaf/<br>NX-Diffuser](https://github.com/PalindromicBreadLoaf/NX-Diffuser) | |  |  
+| 🟢 Jet Force Gemini | 1.0.0-alpha.1 | 08/12/2026 | [guiwege/<br>jetforcegemini-nx](https://github.com/guiwege/jetforcegemini-nx) | |  |  
 | The Legend of Zelda:<br>Majora's Mask (YoshiCrystal9) | 4.0.0 nx | 30/01/2026 | [YoshiCrystal9/<br>2ship2harkinian-Switch](https://github.com/YoshiCrystal9/2ship2harkinian-Switch/) | [Link](https://gbatemp.net/threads/majoras-mask-switch-port-2ship-2harkinian.667996/) |  |  
 | 🟢 The Legend of Zelda:<br>Majora's Mask (reflex909) | 5.0.1 v6 | 02/12/2026 | [reflex909/<br>2ship2harkinian-Switch](https://github.com/reflex909/2ship2harkinian-Switch) | [Link](https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/) |  |  
 | 🟢 The Legened of Zelda:<br>Ocarina of Time | 9.3.2-nx1 | 07/12/2026 | [timschneeb/<br>Shipwright-Switch](https://github.com/timschneeb/Shipwright-Switch/) | [Link](https://gbatemp.net/threads/ocarina-of-time-switch-port-ship-of-harkinian.630367/) |  |  
@@ -685,7 +694,8 @@ Alphabetized by system  (27)
 | StarCraft64 (gabryboy12-ai) | 1.5.0 | 04/11/2026 | [gabryboy12-ai/<br>StarCraft64-NX](https://github.com/gabryboy12-ai/StarCraft64-NX) | |  |  
 | StarCraft64 (Thorhax) | 1.5.0 | 04/11/2026 | [Thorhax/<br>StarCraft64-NX](https://github.com/Thorhax/StarCraft64-NX) | |  |  
 | Star Wars: Rogue Squadron | 1.0.1 | 19/11/2026 | [FurryLilManChild/<br>rs64-nx](https://github.com/FurryLilManChild/rs64-nx) | |  |  
-| Super Mario 64 | 3.0.0 | 07/09/2026 | [HarbourMasters/<br>Ghostship](https://github.com/HarbourMasters/Ghostship) | [Link](https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/) |  |  
+| 🟢 Super Mario 64 (Ghostship-deko3d) | 3.0.0-r1 | 06/12/2026 | [Parm-1/<br>ghostship-deko3d](https://github.com/Parm-1/ghostship-deko3d) | |  |  
+| Super Mario 64 (HarbourMasters) | 3.0.0 | 07/09/2026 | [HarbourMasters/<br>Ghostship](https://github.com/HarbourMasters/Ghostship) | [Link](https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/) |  |  
 | Super Smash Bros. (KawaiiBunga) | 1.6.0 | 23/09/2026 | [KawaiiBunga/<br>BattleShipNX](https://github.com/KawaiiBunga/BattleShipNX) | |  |  
 | Super Smash Bros. (delsonazevedo) | 1.3.0 | 12/06/2026 | [delsonazevedo/<br>BattleShip-Switch](https://github.com/delsonazevedo/BattleShip-Switch) | |  |  
 | Wave Race 64 (1weell) | 0.1.0 | 21/09/2026 | [1weell/<br>RaceWave46-Switch](https://github.com/1weell/RaceWave46-Switch) | |  |  
@@ -875,7 +885,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Plants Vs Zombies | 2026-07-02 | 02/07/2026 | [HayatoG/<br>PVZ-Portable](https://github.com/HayatoG/PvZ-Portable/) | |  |  
 | Plants Vs. Zombies: DLC Edition | *beta*-2.5.3 | 23/11/2026 | [aks796/<br>pvzdlc_nx](https://github.com/aks796/pvzdlc_nx) | |  |  
 | PokeMMO | 1.1.9 | 09/11/2026 | [Petit-Prince-dev/<br>PokeMMO-NX](https://github.com/Petit-Prince-dev/PokeMMO-NX) | [Link](https://gbatemp.net/threads/pokemmo-is-now-running-natively-on-the-nintendo-switch.685027/) |  |  
-| Project Zomboid | 0.5 | 29/10/2026 | [etonedemid/<br>zomboid-switch](https://github.com/etonedemid/zomboid-switch) | |  |  
+| Project Zomboid | 0.5 | 29/10/2026 | [etonedemid/<br>zomboid-switch](https://github.com/etonedemid/zomboid-switch) | | 🟩 |  
 | Psychonauts (i3sey) | 0.2.0 *prerelease* | 26/11/2026 | [i3sey/<br>PsychoSW](https://github.com/i3sey/PsychoSW) | |  |  
 | 🟢 Psychonauts (Ligux01) | 0.5.6 | 06/12/2026 | [Ligux01/<br>Psychonauts-nx](https://github.com/Ligux01/Psychonauts-nx) | |  |  
 | Quake | 0.93.3 NX | 04/09/2026 | [Thorhax/<br>Quakespasm-NX-Modern](https://github.com/Thorhax/Quakespasm-NX-Modern) | |  |  
@@ -941,7 +951,8 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | 🟢 Knuckles Chaotix | 1.0.4 | 08/12/2026 | [Thorhax/<br>ChaotixRecompiled](https://github.com/Thorhax/ChaotixRecompiled) | |  | 
 | Mickey & Donald Collection | 1.1.2 | 17/11/2026 | [simplePsyduck/<br>MickeyAndDonaldCollection-NX](https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX) | [Link](https://gbatemp.net/threads/mickey-donald-collection-castle-of-illusion-quackshot-world-of-illusion.686415/) |  |  
 | Ristar | beta-v1 | 17/11/2026 | [simplePsyduck/<br>Ristar_nx](https://github.com/simplePsyduck/Ristar_nx) |  |  | 
-| Tiny Toon Adventures: Buster's Hidden Treasure | v1.0 | 17/11/2026 | [simplePsyduck/<br>BustersHiddenTreasure-NX](https://github.com/simplePsyduck/BustersHiddenTreasure-NX) |  |  |
+| 🟢 Sonic 3 & Knuckles | 26.03.28.0-switch-rel2 | 21/09/2026 | [fm360/<br>sonic3air](https://github.com/fm360/sonic3air) |  |  | 
+| Tiny Toon Adventures: Buster's Hidden Treasure | 1.0 | 17/11/2026 | [simplePsyduck/<br>BustersHiddenTreasure-NX](https://github.com/simplePsyduck/BustersHiddenTreasure-NX) |  |  |
 | Virtua Racing Deluxe (32x) | 1.0.0 | 02/10/2026 | [Thorhax/<br>sega-vr-disasm](https://github.com/Thorhax/sega-vr-disasm) | |  |  
 
 - 1/6 updated 09/12/2026  
@@ -983,6 +994,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Downhill Domination (alexyt2021es) | 1.0 | 15/11/2026 | [alexyt2021es/<br>Downhill-NX](https://gitlab.com/alexyt2021es/Downhill-NX/-/blob/main/README_EN.md) | |  |  
 | 🟢 Dragonball Z: Budokai Tenkaichi 3 | 2.2.2 | 04/12/2026 | [alexyt2021es/<br>DBT-NX](https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md) | |  |  
 | Dragonball Z: Budokai Tenkaichi 4 | 1.3 | 29/11/2026 | [alexyt2021es/<br>Tenkaichi4-NX](https://gitlab.com/alexyt2021es/Tenkaichi4-NX/-/blob/main/README_EN.md) | |  |  
+| 🟢 Grand Theft Auto: Vice City Stories | 0.1.0 | 09/12/2026 | [unlimited6204/<br>vcs_nx](https://github.com/unlimited6204/vcs_nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10964005) |  |  
 | Jak and Daxter Trilogy | 1.1.4-beta | 23/11/2026 | [fildicio/<br>jak-project-switch](https://github.com/fildicio/jak-project-switch) | [Link](https://gbatemp.net/threads/opengoal-port-on-nintendo-switch.684945/) |  |  
 | Need for Speed: Hot Pursuit 2 | 1.0 | 18/11/2026 | [HDErick/<br>NFSHP2_Switch_Port](https://github.com/HDErick/NFSHP2_Switch_Port) | |  |  
 | Rampage: Total Destruction | 1.2.8 | 11/11/2026 | [jjmhalew/<br>RampageRE](https://github.com/jjmhalew/RampageRE) | [Link](https://gbatemp.net/threads/rampage-total-destruction-port-with-optional-content-from-wii.685951/) |  |  
