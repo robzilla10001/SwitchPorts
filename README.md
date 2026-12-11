@@ -570,7 +570,7 @@ Alphabetized by system  (27)
 | 🟢 Max Payne 3 | *released* | 06/12/2026 | [VasilkovND/<br>mp3-nx](https://github.com/VasilkovND/mp3-nx) | |  |  
 | Metal Gear Rising: Revengeance (tuacapoo) | 0.2.2 | 23/10/2026 | [tuancapoo/<br>mgr-nx-deko](https://github.com/tuancapoo/mgr-nx-deko) | |  |
 | Metal Gear Rising: Revengeance (Spawnn-7) | 0.4 | 26/11/2026 | [Spawnn-7/<br>Mgrr-nx](https://github.com/Spawnn-7/Mgrr-nx) | |  |    
-| 🟢 Metal Gear Solid V: The Phantom Pain | *alpha* | 10/12/2026 | [davidwstt/<br>mgsv-recomp](https://github.com/davidwstt/mgsv-recomp) | |  |
+| 🟢 Metal Gear Solid V: The Phantom Pain | *alpha* | 10/12/2026 | [davidwstt/<br>mgsv-recomp](https://github.com/davidwstt/mgsv-recomp) | |  |  
 | 🟢 Midnight Club Los Angeles | 0.3.0-c330 | 30/11/2026 | [Wivi2013/<br>mcla-nx](https://github.com/Wivi2013/mcla-nx) |  |  
 | Mini Ninjas | 1.0.8 | 05/11/2026 | [infriker/<br>mini-ninjas-nx](https://github.com/infriker/mini-ninjas-nx) | |  |  
 | Monster High: New Ghoul in School | *released* | 21/10/2026 | [adumah/<br>mhnwis-nx](https://github.com/adumah/mhnwis-nx) | |  |  
