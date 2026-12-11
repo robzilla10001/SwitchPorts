@@ -579,7 +579,7 @@ Alphabetized by system  (27)
 | 🟢 Need for Speed: Carbon (Kaays) | 1.0.1 | 04/12/2026 | [Kaays/<br>nfscarbon-nx](https://github.com/Kaays/nfscarbon-nx) | | 🟩 |  
 | Need for Speed: Carbon (zofo007) | 1.1.0 | 29/10/2026 | [zofo007/<br>NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | |  |  
 | Need for Speed: Most Wanted | 1.0.0 | 27/09/2026 | [StevensND/<br>nfsmw-nx](https://github.com/StevensND/nfsmw-nx) | [Link](https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/) |  |  
-| 🟢 Need for Speed: ProStreet (Wivi2013) | 0.10.6 Beta | 08/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
+| 🟢 Need for Speed: ProStreet | 0.11.1 Beta4 | 11/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
 | 🟢 NieR Gestalt | 1.0.3 | 09/12/2026 | [LoLrD/<br>nier-nx](https://github.com/LoLrD/nier-nx) | [Link](https://gbatemp.net/threads/nier-gestalt-xbox-360-native-port-for-switch.686902/) |  |  
 | Nights into Dreams | 1.0.3 | 23/11/2026 | [ChanseyIsTheBest/<br>nights-nx](https://github.com/ChanseyIsTheBest/nights-nx) | [Link](https://gbatemp.net/threads/nights-into-dreams-xbox-360-ver-switch-port.685961/unread) |  |  
 | Operation Darkness | 1.0.0 | 13/11/2026 | [liartes/<br>operation-darkness-nx](https://github.com/liartes/operation-darkness-nx) | |  |  
