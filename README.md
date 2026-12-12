@@ -834,7 +834,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Alien vs. Predator: Gold | v2026-nx | 13/09/2026 | [Thorhax/<br>AvP-Gold-NX-Modern](https://github.com/Thorhax/AvP-Gold-NX-Modern) | |  |  
 | Atomic Bomberman | 1.0.8 | 31/10/2026 | [rashevskyv/<br>atomic-bomberman](https://github.com/rashevskyv/atomic-bomberman) | [Link](https://gbatemp.net/threads/atomic-bomberman-for-switch.685994/) |  |  
 | 🟢 Barnyard | 0.90.0 | 07/12/2026 | [JohnJames29/<br>Barnyard-NX](https://github.com/JohnJames29/Barnyard-NX) | |  |  
-| 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | |  |  
+| 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | | 🟩 |  
 | 🟢 The Binding of Isaac: Repentance+ | 0.2.5 | 01/12/2026 | [antoniotorres02/<br>isaac-switch-native](https://github.com/antoniotorres02/isaac-switch-native) | [Link](https://gbatemp.net/threads/binding-of-isaac-repentance-port.685733/) |  |  
 | Black & White | 0.4.0 | 27/10/2026 | [gitgarage/<br>openblack](https://github.com/gitgarage/openblack) | [Link](https://gbatemp.net/threads/release-openblack-for-switch-black-white-2001-on-nintendo-switch.685558/) |  |  
 | 🟢 Buckshot Roulette | 1.0.0 | 04/12/2026 | [HolyJoey/<br>buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | |  |  
@@ -859,7 +859,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Fallout | 1.1.0 | 21/05/2026 | [ryandeering/<br>fallout-ce-switch](https://github.com/ryandeering/fallout-ce-switch/) | [Link](https://gbatemp.net/threads/fallout-1-2-ce-switch-port.681906/) |  |  
 | Fallout 2 | 1.1.1 | 21/05/2026 | [ryandeering/<br>fallou2-ce-switch](https://github.com/ryandeering/fallout2-ce-switch/) | [Link](https://gbatemp.net/threads/fallout-1-2-ce-switch-port.681906/) |  |  
 | Freespace 2 | 1.0.1 | 28/06/2026 | [NaGaa95/<br>freespace2_nx](https://github.com/NaGaa95/freespace2_nx) | |  |  
-| 🟢 Five nights in Anime | completed | 12/12/2026 | [BizzerowasnotAvailable/<br>fnia-nx](https://github.com/Bizzerowasnotavailable/fnia-nx) | |  |  
+| 🟢 Five nights in Anime | completed | 12/12/2026 | [BizzerowasnotAvailable/<br>fnia-nx](https://github.com/Bizzerowasnotavailable/fnia-nx) | | ✳️ |  
 | Half Life | 4261 | 30/11/2026 | [FWGS/<br>xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs/) | [Link](https://gbatemp.net/threads/xash3d-half-life-custom-goldsrc-engine-for-switch.522848/) |  |  
 | Harry Potter and the Chamber of Secrets | 1.2.0 | 19/11/2026 | [the-deshpande/<br>hp2_switch](https://github.com/the-deshpande/hp2_switch) | |  |  
 | Heroes of Might & Magic II | 1.1.18 | 08/11/2026 | [ihhub/<br>fheroes2](https://github.com/ihhub/fheroes2/) | |  |  
