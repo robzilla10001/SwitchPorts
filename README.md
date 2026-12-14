@@ -859,7 +859,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Fallout | 1.1.0 | 21/05/2026 | [ryandeering/<br>fallout-ce-switch](https://github.com/ryandeering/fallout-ce-switch/) | [Link](https://gbatemp.net/threads/fallout-1-2-ce-switch-port.681906/) |  |  
 | Fallout 2 | 1.1.1 | 21/05/2026 | [ryandeering/<br>fallou2-ce-switch](https://github.com/ryandeering/fallout2-ce-switch/) | [Link](https://gbatemp.net/threads/fallout-1-2-ce-switch-port.681906/) |  |  
 | Freespace 2 | 1.0.1 | 28/06/2026 | [NaGaa95/<br>freespace2_nx](https://github.com/NaGaa95/freespace2_nx) | |  |  
-| 🟢 Five Nights in Anime | *released* | 12/12/2026 | [BizzerowasnotAvailable/<br>fnia-nx](https://github.com/Bizzerowasnotavailable/fnia-nx) | | |  
+| 🟢 Five Nights in Anime | *released* | 12/12/2026 | [BizzerowasnotAvailable/<br>fnia-nx](https://github.com/Bizzerowasnotavailable/fnia-nx) | |  |  
 | Half Life | 4261 | 30/11/2026 | [FWGS/<br>xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs/) | [Link](https://gbatemp.net/threads/xash3d-half-life-custom-goldsrc-engine-for-switch.522848/) |  |  
 | Harry Potter and the Chamber of Secrets | 1.2.0 | 19/11/2026 | [the-deshpande/<br>hp2_switch](https://github.com/the-deshpande/hp2_switch) | |  |  
 | Heroes of Might & Magic II | 1.1.18 | 08/11/2026 | [ihhub/<br>fheroes2](https://github.com/ihhub/fheroes2/) | |  |  
