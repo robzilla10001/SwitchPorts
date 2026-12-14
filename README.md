@@ -986,6 +986,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Ms. PacMan Maze Madness | 1.1 | 19/10/2026 | [adumah/<br>MsPacManMazeMadnessRecomp](https://github.com/adumah/MsPacManMazeMadnessRecomp) | |  |  
 | WipEout | *released* | 12/07/2026 | [emuman100/<br>wipeout-rewrite-nintendo-switch-homebrew](https://github.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew) |  |  |  
 | Tekken 3 | 1.5.1 | 23/11/2026 | [markaurel13/<br>tekken3-nx](https://github.com/markaurel13/tekken3-nx) | [Link](https://gbatemp.net/threads/tekken-3-definitive-edition-native-port.686192/) |  |  
+| Yu-Gi-Oh: Forbidden Memories | 0.3.0 | 18/10/2026 | [hitaloose/<br>Yu-Gi-Oh-Forbidden-Memories-Recompiled](https://github.com/hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled) | |  |  
 
 - 1/6 updated 09/12/2026  
 ⎯ [Top](#toc)
