@@ -834,7 +834,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Alien vs. Predator: Gold | v2026-nx | 13/09/2026 | [Thorhax/<br>AvP-Gold-NX-Modern](https://github.com/Thorhax/AvP-Gold-NX-Modern) | |  |  
 | Atomic Bomberman | 1.0.8 | 31/10/2026 | [rashevskyv/<br>atomic-bomberman](https://github.com/rashevskyv/atomic-bomberman) | [Link](https://gbatemp.net/threads/atomic-bomberman-for-switch.685994/) |  |  
 | 🟢 Barnyard | 0.90.0 | 07/12/2026 | [JohnJames29/<br>Barnyard-NX](https://github.com/JohnJames29/Barnyard-NX) | |  |  
-| 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | | |  
+| 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | |  |  
 | 🟢 The Binding of Isaac: Repentance+ | 0.2.5 | 01/12/2026 | [antoniotorres02/<br>isaac-switch-native](https://github.com/antoniotorres02/isaac-switch-native) | [Link](https://gbatemp.net/threads/binding-of-isaac-repentance-port.685733/) |  |  
 | Black & White | 0.4.0 | 27/10/2026 | [gitgarage/<br>openblack](https://github.com/gitgarage/openblack) | [Link](https://gbatemp.net/threads/release-openblack-for-switch-black-white-2001-on-nintendo-switch.685558/) |  |  
 | 🟢 Buckshot Roulette | 1.0.0 | 04/12/2026 | [HolyJoey/<br>buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | |  |  
