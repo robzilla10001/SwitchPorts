@@ -75,6 +75,7 @@ body:
         - "System22-nx"
         - "YabaSanshiro"
         - "Vita3K"
+        - "RealLive Visual Novel Engine"
         - "D.Smile NX"
         - "Cemu"
         - "Autorun"
@@ -127,9 +128,11 @@ body:
         - "N.O.V.A. 3: Near Orbit Vanguard Alliance"
         - "Pivvot"
         - "Plants vs. Zombies Touch"
+        - "Quadropus Rampage"
         - "Rainbow Six: Shadow Vanguard"
         - "Rayman: Jungle Run"
         - "Rayman: Fiesta Run"
+        - "Salamander HD"
         - "Samurai II: Vengeance"
         - "Smash Hit"
         - "SoulCalibur"
@@ -233,6 +236,7 @@ body:
         - "Max Payne"
         - "Mega Man X Regenesis"
         - "Metroid Prime Origins"
+        - "MiSide"
         - "MUL.MASH.TAB.BA.GAL.GAL"
         - "NBA Jam"
         - "Osmos"
@@ -290,6 +294,7 @@ body:
         - "VVVVVV"
         - "Where's My Water"
         - "Where's My Water 2"
+        - "World of Demons"
         - "Ys Chronicles 1"
         - "ZOOKEEPER DX"
   - type: dropdown
@@ -298,6 +303,7 @@ body:
       label: "Arcade - which game?"
       description: "Only fill this in if you chose Arcade above."
       options:
+        - "Cho Ren Sha"
         - "Cyber Troopers Virtual-On"
         - "Daytona USA"
         - "Killer Instinct"
@@ -332,10 +338,12 @@ body:
         - "FIFA Street"
         - "FIFA Street 2"
         - "Flatout 2"
+        - "Fusion Frenzy"
         - "Futurama"
         - "The Godfather"
         - "Halo: Combat Evolved (thelinkin3000)"
         - "Halo: Combat Evolved (seamusduncmcgrath)"
+        - "Halo 2"
         - "Ice Age 2: The Meltdown"
         - "Jet Set Radio Future"
         - "Kung Fu Chaos"
@@ -348,6 +356,7 @@ body:
         - "Need for Speed: Carbon"
         - "Need for Speed: Underground"
         - "Need for Speed: Underground 2"
+        - "NFL Street 2"
         - "Poker Smash"
         - "Prince of Persia: Sands of Time"
         - "Psi-Ops: The Mindgate Conspiracy"
@@ -402,6 +411,7 @@ body:
         - "Devil May Cry"
         - "Dishonored (cznn999)"
         - "Dishonored (VibePorter)"
+        - "The Dishwasher: Vampire Smile"
         - "Dragon Ball Raging Blast 2"
         - "Dragon Ball Z: Budokai 3 HD (alexyt2021es)"
         - "Dragon Ball Z: Budokai 3 HD (ramonDias07)"
@@ -438,7 +448,7 @@ body:
         - "Lost Odyssey"
         - "Lost Planet 3"
         - "Madagascar: Escape 2 Africa"
-        - "Magic: The Gathering - Duels of the Planeswalkers 2009"
+        - "Magic: The Gathering - Duels of the Planeswalkers (2009)"
         - "Magic: The Gathering - Duels of the Planeswalkers 2012"
         - "Magic: The Gathering - Duels of the Planeswalkers 2013"
         - "Magic: The Gathering - Duels of the Planeswalkers 2014"
@@ -454,6 +464,7 @@ body:
         - "Monster High: New Ghoul in School"
         - "Mortal Kombat Komplete Edition"
         - "Mushihimesama Futari"
+        - "N+"
         - "Naruto: Rise of a Ninja"
         - "Need for Speed: Carbon (Kaays)"
         - "Need for Speed: Carbon (zofo007)"
@@ -466,6 +477,7 @@ body:
         - "Peggle"
         - "Peggle 2"
         - "Project Gotham Racing 3"
+        - "Project Gotham Racing 4"
         - "Prototype"
         - "Pure"
         - "Ridge Racer 6"
@@ -497,7 +509,8 @@ body:
         - "Torchlight (GreenSwampDweller)"
         - "Ultimate Marvel vs Capcom 3"
         - "Ultra Street Fighter IV"
-        - "Watch Dogs"
+        - "Watch Dogs (itsv1eds)"
+        - "Watch Dogs (BanhMi93P)"
         - "The Witcher 2: Definitive Edition"
         - "WWE 2K14"
         - "X-Men Origins: Wolverine - Uncaged Edition"
@@ -524,6 +537,7 @@ body:
       description: "Only fill this in if you chose Nintendo DS above."
       options:
         - "The Legend of Zelda:Phantom Hourglass"
+        - "Kingdom Hearts 358/2 Days"
         - "Mario Kart DS"
         - "Metroid Prime: Hunters"
         - "Sonic Rush"
@@ -647,14 +661,16 @@ body:
         - "New Super Mario Bros. Wii (schuler-ph)"
         - "New Super Mario Bros. Wii (timschneeb)"
         - "Super Paper Mario"
+        - "Wii SportsWii Sports Resort"
   - type: dropdown
     id: item_wiiu
     attributes:
       label: "Nintendo Wii U - which game?"
       description: "Only fill this in if you chose Nintendo Wii U above."
       options:
-        - "Splinter Cell: Blacklist"
         - "The Legend of Zelda:Wind Waker HD"
+        - "Splinter Cell: Blacklist"
+        - "Tekken Tag Tournament 2"
   - type: dropdown
     id: item_pc
     attributes:
@@ -750,6 +766,7 @@ body:
         - "Touhou 10: Mountain of Faith"
         - "Touhou 11: Subterranean Animism"
         - "Touhou 12: Undefined Fantastic Object"
+        - "Touhou 14: Double Dealing Character"
         - "Touhou 15: Legacy of Lunatic Kingdom"
         - "Touhou 17: Wily Beast and Weakest Creature"
         - "Touhou 20: Fossilized Wonders"
@@ -800,11 +817,14 @@ body:
       description: "Only fill this in if you chose Sony Playstation above."
       options:
         - "Castlevania: Symphony of the Night"
+        - "Crash Bash"
+        - "Crash Team Racing"
         - "Digimon World 3"
         - "Lain"
         - "Ms. PacMan Maze Madness"
-        - "WipEout"
+        - "Oddworld: Abe's ExoddusOddworld: Abe's Oddysee"
         - "Tekken 3"
+        - "WipEout"
         - "Yu-Gi-Oh: Forbidden Memories"
   - type: dropdown
     id: item_ps2
@@ -851,6 +871,7 @@ body:
       options:
         - "Dragons Crown Pro"
         - "God of War Collection"
+        - "The Sims"
   - type: dropdown
     id: status
     attributes:
