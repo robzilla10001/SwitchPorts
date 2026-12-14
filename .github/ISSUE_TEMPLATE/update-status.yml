@@ -805,6 +805,7 @@ body:
         - "Ms. PacMan Maze Madness"
         - "WipEout"
         - "Tekken 3"
+        - "Yu-Gi-Oh: Forbidden Memories"
   - type: dropdown
     id: item_ps2
     attributes:
