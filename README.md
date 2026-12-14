@@ -192,7 +192,7 @@ Alphabetized by system  (27)
 | WIIU | Cemu | 1.3.4 | 24/11/2026 | [NaGaa95/<br>Cemu-nx](https://github.com/NaGaa95/Cemu-nx) | [Link](https://gbatemp.net/threads/cemu-wii-u-emulator-switch-port.683219/) |  |  
 | WIN | Autorun | test-build-4 | 24/09/2026 | [danfromtico/<br>autorun](https://github.com/danfromtico/autorun) | [Link](https://gbatemp.net/threads/autorun-play-windows-pc-games-on-your-nintendo-switch.684587/) |  |  
 
-- /31 Updated 14/12/2026  
+- 6/31 Updated 14/12/2026  
 ⎯ [Top](#toc)  
 
 <a id="and32"></a>  
