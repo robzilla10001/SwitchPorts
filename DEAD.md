@@ -15,10 +15,10 @@ and posts about what is missing. Check here first please?
 Alphabetized by system  
 ⎯ [Android 64bit](#and64)  
 ⎯ [Microsoft Xbox](#xbox)  
+⎯ [Microsoft Xbox 360](#x360)  
 ⎯ [Nintendo 64](#n64)  
 ⎯ [PC](#pc)  
 ⎯ [Super Nintendo Entertainment System](#snes)  
-
 
 ## List (perpetual WIP)
 
@@ -50,12 +50,19 @@ Alphabetized by system
 
 ⎯ [Top](#toc)  
 
-
 <a id="xbox"></a>  
 ### Microsoft Xbox  
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Updated for FW 21+? |  
 | --- | --- | --- | --- | --- | --- |  
 | 🟠 Midnight Club 3: Dub Edition | 1.1.0 | 05/11/2026 | [laureladastra/<br>mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10929991) |  |    
+
+⎯ [Top](#toc)
+
+<a id="x360"></a>  
+### Microsoft Xbox 360  
+| Game | Version | Last Updated? | Link | GBATemp Thread? | Updated for FW 21+? |  
+| --- | --- | --- | --- | --- | --- |  
+| 🟠 Mass Effect | 0.3.0 | 10/12/2026 | [nebadasSwifty/<br>masseffect-nx](https://github.com/nebadasSwifty/masseffect-nx) | |  |  
 
 ⎯ [Top](#toc)
 
