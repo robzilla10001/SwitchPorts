@@ -1064,5 +1064,5 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 - 1/3 updated 14/12/2026
 ⎯ [Top](#toc)
 
-- 100/688 total updated 09/12/2026  
+- 99/688 total updated 09/12/2026  
 ⎯ [Top](#toc)  
