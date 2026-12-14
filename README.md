@@ -711,7 +711,7 @@ Alphabetized by system  (27)
 | StarCraft64 (gabryboy12-ai) | 1.5.0 | 04/11/2026 | [gabryboy12-ai/<br>StarCraft64-NX](https://github.com/gabryboy12-ai/StarCraft64-NX) | |  |  
 | StarCraft64 (Thorhax) | 1.5.0 | 04/11/2026 | [Thorhax/<br>StarCraft64-NX](https://github.com/Thorhax/StarCraft64-NX) | |  |  
 | Star Wars: Rogue Squadron | 1.0.1 | 19/11/2026 | [FurryLilManChild/<br>rs64-nx](https://github.com/FurryLilManChild/rs64-nx) | |  |  
-| 🟢 Super Mario 64 (Ghostship-deko3d) | 3.6.0 | 13/12/2026 | [Parm-1/<br>ghostship-deko3d](https://github.com/Parm-1/ghostship-deko3d) | |  |  
+| 🟢 Super Mario 64 (Parm-1) | 3.6.0 | 13/12/2026 | [Parm-1/<br>ghostship-deko3d](https://github.com/Parm-1/ghostship-deko3d) | |  |  
 | Super Mario 64 (HarbourMasters) | 3.0.0 | 07/09/2026 | [HarbourMasters/<br>Ghostship](https://github.com/HarbourMasters/Ghostship) | [Link](https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/) |  |  
 | Super Smash Bros. (KawaiiBunga) | 1.6.0 | 23/09/2026 | [KawaiiBunga/<br>BattleShipNX](https://github.com/KawaiiBunga/BattleShipNX) | |  |  
 | Super Smash Bros. (delsonazevedo) | 1.3.0 | 12/06/2026 | [delsonazevedo/<br>BattleShip-Switch](https://github.com/delsonazevedo/BattleShip-Switch) | |  |  
