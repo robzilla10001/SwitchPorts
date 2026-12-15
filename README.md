@@ -538,7 +538,7 @@ Alphabetized by system  (27)
 | Dragon Ball Z: Budokai 3 HD (alexyt2021es) | 1.0 | 14/11/2026 | [alexyt2021es/<br>Budokai-NX](https://gitlab.com/alexyt2021es/Budokai-NX/-/blob/main/README_EN.md) | |  |  
 | Dragon Ball Z: Budokai 3 HD (ramonDias07) | 0.1.62 | 26/11/2026 | [ramonDias07/<br>Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | [Link](https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/) |  |  
 | Dungeon Defenders | 0.1.0 | 03/12/2026 | [Zumoly/<br>dungeon-defenders-nx](https://github.com/Zumoly/dungeon-defenders-nx) | |  |  
-| 🟢 El Chavo Kart | 0.0.1 | 14/12/2026 | [FelipheStival/<br>chaves-kart-nx](https://github.com/FelipheStival/chaves-kart-nx/blob/main/README.en.md) | | 🟨 |  
+| 🟢 El Chavo Kart | 0.0.1 | 14/12/2026 | [FelipheStival/<br>chaves-kart-nx](https://github.com/FelipheStival/chaves-kart-nx/blob/main/README.en.md) | |  |  
 | F.E.A.R. | v0.2.1 | 06/11/2026 | [infriker/<br>fear-nx](https://github.com/infriker/fear-nx) |  |  |  
 | 🟢 Fallout 3 (YottaImoto) | 1.0.3 | 08/12/2026 | [YottaImoto/<br>F3NX](https://github.com/YottaImoto/F3NX) | |  |  
 | 🟢 Fallout: New Vegas | 1.2 | 13/12/2026 | [CypherNoodle/FNV-NX](https://github.com/CypherNoodle/FNV-NX) | [Link](https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/) |  |  
