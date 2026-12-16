@@ -237,7 +237,7 @@ Alphabetized by system  (27)
 | Modern Combat 2: Black Pegasus | 1.0.0 | 28/11/2026 | [mzy1996/<br>mc2bp_nx](https://github.com/mzy1996/mc2bp_nx) | |  |  
 | Modern Combat 3: Fallen Nation | 1.0.1 | 28/10/2026 | [Kaays/<br>mc3_nx](https://github.com/Kaays/mc3_nx) | |  |  
 | Modern Combat 4: Zero Hour | 1.0.1 | 27/10/2026 | [Kaays/<br>mc4_nx](https://github.com/Kaays/mc4_nx) | |  | 
-| 🟢 Mount & Blade: Warband | 1.0.0 | 13/12/2026 | [Kaays/<br>warband_nx](https://github.com/Kaays/warband_nx) | |  |
+| 🟢 Mount & Blade: Warband | 1.0.2 | 15/12/2026 | [Kaays/<br>warband_nx](https://github.com/Kaays/warband_nx) | | 🟩 |
 | Need for Speed: Most Wanted | 0.3.2 | 09/11/2026 | [SantiBros/NFSMost<br>Wanted2012-Android-Switch](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch) | |  |  
 | N.O.V.A. - Near Orbit Vanguard Alliance | 1.0.0 | 03/12/2026 | [mzy1996/<br>nova_nx](https://github.com/mzy1996/nova_nx) | |  |  
 | N.O.V.A. 3: Near Orbit Vanguard Alliance | 1.0.1 | 11/10/2026 | [markaurel13/<br>nova3-nx](https://github.com/markaurel13/nova3-nx) | [Link](https://gbatemp.net/threads/n-o-v-a-3-switch-port.685264/) |  |  
