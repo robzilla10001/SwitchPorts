@@ -204,6 +204,7 @@ Alphabetized by system  (27)
 | Amateur Surgeon 4 | v1.0 | 19/11/2026 | [simplePsyduck/<br>AmatuerSurgeon4_nx](https://github.com/simplePsyduck/AmatuerSurgeon4_nx) |  |  |  
 | Amazing Spider-Man 2 | 1.0.0 | 06/10/2026 | [boraeskicioglu/<br>tasm2_nx](https://github.com/boraeskicioglu/tasm2_nx) | [Link](https://gbatemp.net/threads/the-amazing-spider-man-2-android-switch-port.685253/) |  |  
 | Angry Birds Forever | 1.0.0 | 06/10/2026 | [aks796/<br>abforever_nx](https://github.com/aks796/abforever_nx) | |  |  
+| 🟢 Angry Birds Go! | 1.0.0 | 15/12/2026 | [WarriorCrystal/<br>ABGoNX](https://github.com/WarriorCrystal/ABGoNX) | |  |  
 | 🟢 Angry Birds Rio | 1.0.0 | 07/12/2026 | [aks796/<br>abrio_nx](https://github.com/aks796/abrio_nx) | |  |  
 | 🟢 Angry Birds Seasons | 1.0.0 | 07/12/2026 | [aks796/<br>abseasons_nx](https://github.com/aks796/abseasons_nx) | |  |  
 | 🟢 Angry Birds Space HD | 1.1.0 | 09/12/2026 | [aks796/<br>abspace_nx](https://github.com/aks796/abspace_nx) | |  |  
