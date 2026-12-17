@@ -350,7 +350,8 @@ Alphabetized by system  (27)
 | LEGO Star Wars The Complete Saga | 1.0.4 | 03/11/2026 | [NaGaa95/<br>lswtcs_nx](https://github.com/NaGaa95/lswtcs_nx) | [Link](https://gbatemp.net/threads/lego-star-wars-the-complete-saga-switch-port.682412/) |  |  
 | LEGO Star Wars The Force Awakens | 1.0.2 | 03/11/2026 | [NaGaa95/<br>lswtfa_nx](https://github.com/NaGaa95/lswtfa_nx) | [Link](https://gbatemp.net/threads/lego-star-wars-the-force-awakens-switch-port.682692/) |  |  
 | Level UP: Mario's Minigames Mayhem | 1.0.0 | 14/09/2026 | [aks796/<br>lummm_nx](https://github.com/aks796/lummm_nx) | |  |  
-| Max Payne | 1.0.3 | 03/12/2026 | [NaGaa95/<br>max_nx_v2.1.131](https://github.com/NaGaa95/max_nx_v2.1.131) | [Link](https://gbatemp.net/threads/max-payne-mobile-port-loader.583635/) |  |  
+| Max Payne | 1.0.3 | 03/12/2026 | [NaGaa95/<br>max_nx_v2.1.131](https://github.com/NaGaa95/max_nx_v2.1.131) | [Link](https://gbatemp.net/threads/max-payne-mobile-port-loader.583635/) |  |
+| 🟢 Mega Man Regeared Up | 0.3.4 | 16/12/2026 | [slashieeee/<br>megamangg_nx](https://github.com/slashieeee/megamangg_nx) |  |  |    
 | Mega Man X Regenesis | 1.01.0 | 03/11/2026 | [StevensND/<br>mmxregenesis_nx](https://github.com/StevensND/mmxregenesis_nx) | [Link](https://gbatemp.net/threads/mega-man-x-regenesis-nintendo-switch-port.684160/) |  |  
 | Metroid Prime Origins | 1.1.2d | 05/10/2026 | [bshurikan/<br>mpo_nx](https://github.com/bshurikan/mpo_nx) | [Link](https://gbatemp.net/threads/metroid-prime-origins-fan-game-nintendo-switch-port.684635/) |  |  
 | 🟢 MiSide | 1.0 | 12/12/2026 | [BanhMi93P/<br>miside-nx](https://github.com/BanhMi93P/miside-nx) | |  |  
