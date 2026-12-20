@@ -539,6 +539,7 @@ Alphabetized by system  (27)
 | Dragon Ball Raging Blast 2 | 0.2.0 | 02/11/2026 | [brickyup/<br>raging-blast-2-switch](https://github.com/brickyup/raging-blast-2-switch) | |  |  
 | Dragon Ball Z: Budokai 3 HD (alexyt2021es) | 1.0 | 14/11/2026 | [alexyt2021es/<br>Budokai-NX](https://gitlab.com/alexyt2021es/Budokai-NX/-/blob/main/README_EN.md) | |  |  
 | Dragon Ball Z: Budokai 3 HD (ramonDias07) | 0.1.62 | 26/11/2026 | [ramonDias07/<br>Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | [Link](https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/) |  |  
+| 🟢 Driver: San Francisco | 1.0.0 | 20/12/2026 | [YottaImoto/<br>DRVSF-NX](https://github.com/YottaImoto/DRVSF-NX) | |  |  
 | Dungeon Defenders | 0.1.0 | 03/12/2026 | [Zumoly/<br>dungeon-defenders-nx](https://github.com/Zumoly/dungeon-defenders-nx) | |  |  
 | 🟢 El Chavo Kart | 0.0.1 | 14/12/2026 | [FelipheStival/<br>chaves-kart-nx](https://github.com/FelipheStival/chaves-kart-nx/blob/main/README.en.md) | |  |  
 | F.E.A.R. | v0.2.1 | 06/11/2026 | [infriker/<br>fear-nx](https://github.com/infriker/fear-nx) |  |  |  
