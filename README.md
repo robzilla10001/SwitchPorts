@@ -563,6 +563,7 @@ Alphabetized by system  (27)
 | Hexic 2 | 1.0.1 | 04/11/2026| [ChanseyIsTheBest/<br>hexic2-nx](https://github.com/ChanseyIsTheBest/hexic2-nx) | [Link](https://gbatemp.net/threads/hexic-hd-hexic-2-switch-port.686206/) |  |  
 | Ilomilo | 1.0.0 | 25/11/2026 | [ChanseyIsTheBest/<br>ilomilo-nx](https://github.com/ChanseyIsTheBest/ilomilo-nx) | [Link](https://gbatemp.net/threads/ilomilo-360-ver-switch-port.686923/) |  |  
 | 🟢 Import Tuner Challenge | 1.0.0 | 08/12/2026 | [EN07Z/<br>itc-nx](https://github.com/EN07Z/itc-nx) | |  |  
+| 🟢 Injustice: Gods Among Us | 0.0.1 | 20/12/2026 | [FelipheStival/<br>injustice-nx](https://github.com/FelipheStival/injustice-nx/blob/main/README.en.md) | |  |  
 | Just Cause 2 | p033 | 01/12/2026 | [Vasin228/<br>jc2nx](https://github.com/Vasin228/jc2nx) | | 🟧 |  
 | Kameo: Elements of Power | 1.0.1 | 04/11/2026 | [ChanseyIsTheBest/<br>kameo-nx](https://github.com/ChanseyIsTheBest/kameo-nx) | [Link](https://gbatemp.net/threads/kameo-elements-of-power-switch-port.686207/) |  |  
 | 🟢 Kane & Lynch: Dead Men | 1.0.0 | 08/12/2026 | [iqbalriz/<br>kanelynch-nx](https://github.com/iqbalriz/kanelynch-nx) | |  |  
