@@ -681,9 +681,11 @@ Alphabetized by system  (27)
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | --- | --- | --- | --- | --- | --- |
 | 🟢 Kid Icarus: Uprising | 0.4.1 | 12/12/2026 | [Angle-Brackets/<br>UprisingNX](https://github.com/Angle-Brackets/UprisingNX) |  |  |  
+| 🟢 The Legend of Zelda:<br>A Link Between Worlds | 0.1.0 | 21/12/2026 | [starboard-nx/<br>albw-switch](https://github.com/starboard-nx/albw-switch) | [Link](https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-super-mario-3d-land-1080p60.687614/) |  |  
 | 🟢 The Legend of Zelda:<br>Ocarina of Time 3D | 0.3.4 | 11/12/2026 | [JohnUzoka/<br>TriAevum-Switch](https://github.com/JohnUzoka/TriAevum-Switch) | |  |  
 | Metroid: Samus Returns | 0.6.0 | 11/11/2026 | [FurryLilManChild/<br>MSR-nx](https://github.com/FurryLilManChild/MSR-nx) | |  |  
-| 🟢 Super Mario 3D Land | 1.0.1 | 08/12/2026 | [Thorhax/<br>sm3dl-nx](https://github.com/Thorhax/sm3dl-nx) | |  |  
+| 🟢 Super Mario 3D Land (Thorhax) | 1.0.1 | 08/12/2026 | [Thorhax/<br>sm3dl-nx](https://github.com/Thorhax/sm3dl-nx) | |  |  
+| 🟢 Super Mario 3D Land (starboard-nx) | 0.3.1 | 19/12/2026 | [starboard-nx/<br>sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | [Link](https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-super-mario-3d-land-1080p60.687614/) |  |  
 
 - 3/4 updated 14/12/2026  
 ⎯ [Top](#toc) 
