@@ -964,7 +964,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Sonic Adventure | 1.0.0 | 26/11/2026 | [FurryLilManChild/<br>SonicAdventureRe-NX](https://github.com/FurryLilManChild/SonicAdventureRe-NX) | |  |  
 | Crazy Taxi | 0.5.0 | 04/11/2026 | [FurryLilManChild/<br>CTDC-nx](https://github.com/FurryLilManChild/CTDC-nx) | |  |  
 | Crazy Taxi 2 | 0.5.0 | 08/11/2026 | [FurryLilManChild/<br>CT2-nx/](https://github.com/FurryLilManChild/CT2-nx/) | |  |  
-| 🟢 The House of the Dead 2 | VERSION | 22/12/2026 | [gserect-gif/<br>HOTD2-NX](https://github.com/gserect-gif/HOTD2-NX) | | |
+| 🟢 The House of the Dead 2 | 9.6 | 22/12/2026 | [gserect-gif/<br>HOTD2-NX](https://github.com/gserect-gif/HOTD2-NX) | | |
 
 - 0/3 updated 14/12/2026  
 ⎯ [Top](#toc)  
