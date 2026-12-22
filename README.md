@@ -503,6 +503,7 @@ Alphabetized by system  (27)
 ### Microsoft Xbox 360
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | --- | --- | --- | --- | --- | --- |  
+| 🟢 Ace Combat 6: Fires of Liberation | 1.0.3 | 22/12/2026 | [Wivi2013/<br>gracemeria-nx](https://github.com/Wivi2013/gracemeria-nx) | |  |
 | Alice: Madness Returns | 0.2-beta | 05/11/2026 | [adumah/<br>alice-nx](https://github.com/adumah/alice-nx) | |  |  
 | Angry Birds Trilogy | 1.0 | 16/11/2026 | [slicey64/<br>rehatched-nx](https://github.com/slicey64/rehatched-nx) | |  |  
 | Asura's Wrath | 1.0.2 | 23/11/2026 | [BanhMi93P/<br>asura-nx](https://github.com/BanhMi93P/asura-nx) | [Link](https://gbatemp.net/threads/asuras-wrath-2012-native-nintendo-switch-port.686821/) |  |  
@@ -593,8 +594,8 @@ Alphabetized by system  (27)
 | Naruto: Rise of a Ninja | 0.1.5 | 08/11/2026 | [malinkin-s/<br>naruto-rise-of-a-ninja-nx](https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx) | |  |  
 | 🟢 Need for Speed: Carbon (Kaays) | 1.1.0 | 10/12/2026 | [Kaays/<br>nfscarbon-nx](https://github.com/Kaays/nfscarbon-nx) | | 🟩 |  
 | Need for Speed: Carbon (zofo007) | 1.1.0 | 29/10/2026 | [zofo007/<br>NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | |  |  
-| Need for Speed: Most Wanted | 1.0.0 | 27/09/2026 | [StevensND/<br>nfsmw-nx](https://github.com/StevensND/nfsmw-nx) | [Link](https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/) |  |  
-| 🟢 Need for Speed: ProStreet | 1.0.0 | 14/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
+| 🟢 Need for Speed: Most Wanted | 2.0.3 | 22/12/2026 | [StevensND/<br>nfsmw-nx](https://github.com/StevensND/nfsmw-nx) | [Link](https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/) |  |  
+| 🟢 Need for Speed: ProStreet | 1.1.0 | 20/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
 | 🟢 NieR Gestalt | 1.0.3 | 09/12/2026 | [LoLrD/<br>nier-nx](https://github.com/LoLrD/nier-nx) | [Link](https://gbatemp.net/threads/nier-gestalt-xbox-360-native-port-for-switch.686902/) |  |  
 | Nights into Dreams | 1.0.3 | 23/11/2026 | [ChanseyIsTheBest/<br>nights-nx](https://github.com/ChanseyIsTheBest/nights-nx) | [Link](https://gbatemp.net/threads/nights-into-dreams-xbox-360-ver-switch-port.685961/unread) |  |  
 | Operation Darkness | 1.0.0 | 13/11/2026 | [liartes/<br>operation-darkness-nx](https://github.com/liartes/operation-darkness-nx) | |  |  
