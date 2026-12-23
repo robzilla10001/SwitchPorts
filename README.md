@@ -894,6 +894,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Marble Blast Collection | 1.3.0 | 30/08/2026 | [ChanseyIsTheBest/<br>MBHaxe-Switch](https://github.com/ChanseyIsTheBest/MBHaxe-Switch) | [Link](https://gbatemp.net/threads/mbhaxe-switch-port-marble-blast-gold-ultra-platinum-platinum-quest.684096/) |  |  
 | Mari0 | 1.0.0 | 13/08/2026 | [delsonazevedo/<br>mari0-switch](https://github.com/delsonazevedo/mari0-switch) | |  |  
 | Mari0: Alesan99's Entities | 1.0.0 | 12/09/2026 | [aks796/<br>mari0_ae_nx](https://github.com/aks796/mari0_ae_nx) | |  |  
+| 🟢 Mario vs. Luigi Online | 1.0.0 | 17/12/2026 | [Jonathan8520/<br>mvlo-nx](https://github.com/Jonathan8520/mvlo-nx) | |  |  
 | Mario vs. Luigi Online<br>MiiBumm's Mega Item Mod | 1.0.3 | 20/11/2026 | [aks796/<br>mmim_nx](https://github.com/aks796/mmim_nx) | |  |  
 | McOsu | 33.14 | 08/08/2026 | [McKay42/<br>McOsu-NX](https://github.com/McKay42/McOsu-NX) | [Link](https://gbatemp.net/threads/mcosu-osu-for-the-switch.529564/) |  |  
 | Medal of Honor: Allied Assault | 0.83.0.4 | 03/11/2026 | [NaGaa95/<br>openmohaa_nx](https://github.com/NaGaa95/openmohaa_nx/) | |  |  
