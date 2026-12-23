@@ -165,6 +165,7 @@ Alphabetized by system  (27)
 | AMIGA | UAE4ALL2 HD | 1.07 | 21/09/2026 | [theheroGAC/UAE4ALL2-HD-SWITCH/](https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH/) | [Link](https://gbatemp.net/threads/release-amiga-emulator-uae4all2-for-switch.522539/post-10914616) |  |  
 | DC | 🟢 Flycast | *commit b23179c* | 11/12/2026 | [https://flyinghead.github.io/](https://flyinghead.github.io/flycast-builds/) | [Link](https://gbatemp.net/threads/flycast-standalone-for-nintendo-switch.593111/) |  |  
 | DC | 🟢 Hollycast | 1.4.6 | 14/12/2026 | [nexus382/<br>Hollycast](https://github.com/nexus382/Hollycast) | |  |  
+| Flash | 🟢 FlashNX | 2.1.3 | 15/12/2026 | [Jonathan8520/<br>FlashNX](https://github.com/Jonathan8520/FlashNX) | |  |  
 | J2ME | FreeJ2ME | Proto | 02/09/2026 | [MiaouMeowMiaou/<br>j2me-for-switch](https://github.com/MiaouMeowMiaou/j2me-for-switch) | [Link](https://gbatemp.net/threads/freej2me-on-switch.684170/) |  |  
 | G&W | Yokoi | 1.0.4 | 16/09/2026 | [1timewire1/<br>Yokoi_Game_-_Watch_emulator_switch](https://github.com/1timewire1/Yokoi_Game_-_Watch_emulator_switch/tree/switch-port) | [Link](https://gbatemp.net/threads/yokoi-game-watch-sm5xx-based-lcd-handhelds-emulator.684004/) |  |  
 | KiriKiri | Kirikiroid2-NX | 1.0.1 | 18/10/2026 | [Erige005/<br>Kirikiroid2-NX](https://github.com/Erige005/Kirikiroid2-NX) | [Link](https://gbatemp.net/threads/release-kirikiroid2-nx-kirikiroid2-kirikiri-krkr-visual-novel-player-ported-to-the-switch.684902/) |  |  
