@@ -1023,6 +1023,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Downhill Domination (alexyt2021es) | 1.0 | 15/11/2026 | [alexyt2021es/<br>Downhill-NX](https://gitlab.com/alexyt2021es/Downhill-NX/-/blob/main/README_EN.md) | |  |  
 | Dragonball Z: Budokai Tenkaichi 3 | 2.2.2 | 04/12/2026 | [alexyt2021es/<br>DBT-NX](https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md) | |  |  
 | Dragonball Z: Budokai Tenkaichi 4 | 1.3 | 29/11/2026 | [alexyt2021es/<br>Tenkaichi4-NX](https://gitlab.com/alexyt2021es/Tenkaichi4-NX/-/blob/main/README_EN.md) | |  |  
+| 🟢 Freekstyle | 1.0.0 | 23/12/2026 | [AlexMonroy69/<br>Freekstyle-NX](https://github.com/AlexMonroy69/Freekstyle-NX) | [Link](https://gbatemp.net/threads/release-freekstyle-nx-native-switch-port-of-the-ps2-motocross-game-bring-your-own-pal-disc.687896/) |  |  
 | 🟢 Grand Theft Auto: Vice City Stories | 0.1.0 | 09/12/2026 | [unlimited6204/<br>vcs_nx](https://github.com/unlimited6204/vcs_nx) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10964005) |  |  
 | Jak and Daxter Trilogy | 1.1.4-beta | 23/11/2026 | [fildicio/<br>jak-project-switch](https://github.com/fildicio/jak-project-switch) | [Link](https://gbatemp.net/threads/opengoal-port-on-nintendo-switch.684945/) |  |  
 | Need for Speed: Hot Pursuit 2 | 1.0 | 18/11/2026 | [HDErick/<br>NFSHP2_Switch_Port](https://github.com/HDErick/NFSHP2_Switch_Port) | |  |  
