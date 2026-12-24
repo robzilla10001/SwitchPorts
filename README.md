@@ -693,7 +693,7 @@ Alphabetized by system  (27)
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | --- | --- | --- | --- | --- | --- |
 | Banjo Kazooie | 1.1.0 | 18/08/2026 | [PalindromicBreadLoaf/<br>Docklight](https://github.com/PalindromicBreadLoaf/Docklight) | [Link](https://gbatemp.net/threads/docklight-a-port-of-lighthouse-to-the-nintendo-switch.683488/) |  |  
-| 🟢 Beetle Adventure Racing | 1.1.10 | 24/12/2026 | [solidTensionExperiment/<br>Adventure-Run-NX](https://github.com/solidTensionExperiment/Adventure-Run-NX) | |  |  
+| 🟢 Beetle Adventure Racing | 1.2.0 | 24/12/2026 | [solidTensionExperiment/<br>Adventure-Run-NX](https://github.com/solidTensionExperiment/Adventure-Run-NX) | |  |  
 | Bomberman 64 | 1.0.0 | 16/10/2026 | [paulodiasred/<br>BM64Switch](https://github.com/paulodiasred/BM64Switch) | [Link](https://gbatemp.net/threads/release-bomberman-64-recompiled-native-switch-port-nsp-nro-60-fps.685448/) |  |  
 | Castlevania: Legacy of Darkness | 1.0.0-RC1 | 24/09/2026 | [PalindromicBreadLoaf/<br>LegacyOfDockness](https://github.com/PalindromicBreadLoaf/LegacyOfDockness) | |  |  
 | Conker's Bad Fur Day | RC1 | 18/10/2026 | [DomazinUS/<br>CBFD-Switch](https://github.com/DomazinUS/CBFD-Switch) | [Link](https://gbatemp.net/threads/release-conkers-bad-fur-day-recompiled-for-nintendo-switch-60fps-720p-1080p-stock-clocks.685543/) |  |  
