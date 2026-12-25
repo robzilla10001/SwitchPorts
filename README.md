@@ -591,7 +591,7 @@ Alphabetized by system  (27)
 | Mushihimesama Futari | 1.0.4 | 28/10/2026 | [ChanseyIsTheBest/<br>futari-nx](https://github.com/ChanseyIsTheBest/futari-nx) | [Link](https://gbatemp.net/threads/mushihimesama-futari-xbox-360-ver-switch-port.685115/) |  |  
 | 🟢 N+ | 0.1.3 | 11/12/2026 | [JediSolar1/<br>N_PLUS-NX](https://github.com/JediSolar1/N_PLUS-NX) | |  |  
 | Naruto: Rise of a Ninja | 0.1.5 | 08/11/2026 | [malinkin-s/<br>naruto-rise-of-a-ninja-nx](https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx) | |  |  
-| 🟢 Need for Speed: Carbon (Kaays) | 1.1.0 | 10/12/2026 | [Kaays/<br>nfscarbon-nx](https://github.com/Kaays/nfscarbon-nx) | | 🟩 |  
+| 🟢 Need for Speed: Carbon (Kaays) | 2.0.0 | 25/12/2026 | [Kaays/<br>nfscarbon-nx](https://github.com/Kaays/nfscarbon-nx) | | 🟩 |  
 | Need for Speed: Carbon (zofo007) | 1.1.0 | 29/10/2026 | [zofo007/<br>NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | |  |  
 | Need for Speed: Most Wanted | 1.0.0 | 27/09/2026 | [StevensND/<br>nfsmw-nx](https://github.com/StevensND/nfsmw-nx) | [Link](https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/) |  |  
 | 🟢 Need for Speed: ProStreet | 1.0.0 | 14/12/2026 | [Wivi2013/<br>prostreet-nx](https://github.com/Wivi2013/prostreet-nx) | | |  
