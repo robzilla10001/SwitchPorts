@@ -517,8 +517,7 @@ Alphabetized by system  (27)
 | The Bourne Conspiracy | 0.1.0 *beta* | 28/11/2026 | [zhtipu/<br>Bourne-NX](https://github.com/zhtipu/Bourne-NX) | |  |  
 | Call of Duty: Advanced Warfare | v0.3.0 | 28/11/2026 | [yassinsolim/<br>aw-nx](https://github.com/yassinsolim/aw-nx) |  |  |  
 | Call of Duty: Black Ops II | 1.1.0 | 03/11/2026  | [AlvaroEPena/<br>bo2-360-nx](https://github.com/AlvaroEPena/bo2-360-nx) | [Link](https://gbatemp.net/threads/black-ops-ii-switch-port.686105/) |  |  
-| Call of Duty: Modern Warfare 2 | 1.0.3 | 29/11/2026 | [kyokoxdev/<br>mw2nx](https://github.com/kyokoxdev/mw2nx) | |  |  
-| Call of Duty: Modern Warfare 3 | 1.0.1 | 02/12/2026 | [BanhMi93P/<br>mw3-nx](https://github.com/BanhMi93P/mw3-nx) | |  |  
+| Call of Duty: Modern Warfare 2 | 1.0.3 | 29/11/2026 | [kyokoxdev/<br>mw2nx](https://github.com/kyokoxdev/mw2nx) | |  |   
 | CastleMiner Z | 0.5.2 | 22/11/2026 | [Bizzerowasnotavailable/<br>castleminerz-nx](https://github.com/Bizzerowasnotavailable/castleminerz-nx) | |  |  
 | 🟢 Castlevania: Harmony of Despair | 0.316 | 09/12/2026 | [rashevskyv/<br>cvhd-recomp](https://github.com/rashevskyv/cvhd-recomp) | [Link](https://gbatemp.net/threads/castlevania-harmony-of-despair-xbla-xbox-360-on-switch-windows-and-linux-static-recompilation.686177/) |  |  
 | 🟢 Call of Duty: Modern Warfare 3 | 1.0.1 | 02/12/2026 | [BanhMi93P/<br>mw3-nx](https://github.com/BanhMi93P/mw3-nx) | |  |  
