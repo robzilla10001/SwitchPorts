@@ -507,6 +507,7 @@ Alphabetized by system  (27)
 | Angry Birds Trilogy | 1.0 | 16/11/2026 | [slicey64/<br>rehatched-nx](https://github.com/slicey64/rehatched-nx) | |  |  
 | Asura's Wrath | 1.0.2 | 23/11/2026 | [BanhMi93P/<br>asura-nx](https://github.com/BanhMi93P/asura-nx) | [Link](https://gbatemp.net/threads/asuras-wrath-2012-native-nintendo-switch-port.686821/) |  |  
 | Bakugan: Battle Brawlers | 0.2.3 | 02/11/2026 | [Wiredlainn/<br>Bakugan-NX](https://gitlab.com/wiredlainn/Bakugan-NX) | |  |  
+| 🟢 Bakugan: Defenders of the Core | 0.1.0 | 26/12/2026 | [notrealryan/<br>bakugandotc-nx](https://github.com/notrealryan/bakugandotc-nx) | |  |  
 | Bangai-O HD: Missile Fury | 1.0.1 | 04/11/2026 | [ChanseyIsTheBest/<br>bangaio-nx](https://github.com/ChanseyIsTheBest/bangaio-nx) | [Link](https://gbatemp.net/threads/bangai-o-hd-missile-fury-switch-port.686010/) |  |  
 | Banjo-Kazooie: Nuts & Bolts | 1.0.4 | 24/11/2026 | [ChanseyIsTheBest/<br>renut-nx](https://github.com/ChanseyIsTheBest/renut-nx) | [Link](https://gbatemp.net/threads/banjo-kazooie-nuts-bolts-renut-switch-port.686095/) |  |  
 | BattleBlock Theater | 0.2.0 | 22/10/2026 | [andresarevalo1/<br>BattleBlockRecomp-NX](https://github.com/andresarevalo1/BattleBlockRecomp-NX) | |  | 
