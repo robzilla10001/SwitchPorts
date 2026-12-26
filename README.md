@@ -868,6 +868,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Cosmology of Kyoto | 1.0.0 | 30/10/2026 | [seamusduncmcgrath/<br>CosmologyOfKyoto-Recompiled](https://github.com/seamusduncmcgrath/CosmologyOfKyoto-Recompiled) | |  |
 | Death Rally | 1.2.0 | 17/11/2026 | [VLPLAY-Games/<br>dRally_S](https://github.com/VLPLAY-Games/dRally_S) | |  |  
 | Descent | 0.58.6 | 09/09/2026 | [Thorhax/<br>Descent1-NX-Modern](https://github.com/Thorhax/Descent1-NX-Modern) | |  |  
+| 🟢 Descent / Descent 2 (by Cluster) | 0.60.0 / 1.1 | 23/12/2026 | [ClusterM/<br>dxx-rebirth-switch](https://github.com/ClusterM/dxx-rebirth-switch) | [Link](https://gbatemp.net/threads/yet-another-port-of-descent-and-descent-ii-to-the-nintendo-switch-by-cluster.687884/) |  |  
 | Descent 2 | 0.58.6 | 09/09/2026 | [Thorhax/<br>Descent2-NX-Modern](https://github.com/Thorhax/Descent2-NX-Modern) | [Link](https://gbatemp.net/threads/descent-2-nx.685064/) |  |  
 | Deus EX | 0.1.0 | 05/11/2026 | [JohnUzoka/<br>dx-rust-nx](https://github.com/JohnUzoka/dx-rust-nx) | |  |  
 | Diablo | 1.6.1 | 04/09/2026 | [Thorhax/<br>DevilutionX-NX-Modern](http://github.com/Thorhax/DevilutionX-NX-Modern) | |  |  
