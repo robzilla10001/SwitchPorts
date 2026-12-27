@@ -1042,6 +1042,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |  
 | --- | --- | --- | --- | --- | --- |  
 | P.T. (Silent Hills) | 1.0.2 | 11/11/2026 | [r4lix/<br>pt-nx](https://github.com/r4lix/pt-nx) | |  |  
+| 🟢 The Last of Us Remastered | *pre-release* | 27/12/2026 | [davidwstt/<br>tlou-recomp](https://github.com/davidwstt/tlou-recomp) | |  |  
 
 - 0/1 updated 14/12/2026  
 ⎯ [Top](#toc)
