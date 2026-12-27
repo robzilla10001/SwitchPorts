@@ -811,6 +811,7 @@ Alphabetized by system  (27)
 | 🟢 Secret of Evermore | 1.1.2 | 13/12/2026 | [Thorhax/<br>SecretOfEvermore-NX](https://github.com/Thorhax/SecretOfEvermore-NX) | |  |  
 | Starfox | 0.0.8.8.3 | 01/11/2026 | [kandowontu2/<br>starfox-enhanced](https://github.com/kandowontu2/starfox-enhanced) | [Link](https://gbatemp.net/threads/star-fox-enhanced.684201/) |  |  
 | Super Mario All-Stars | 1.1.2 | 21/11/2026 | [simplePsyduck/<br>SuperMarioAllStars-NX](https://github.com/simplePsyduck/SuperMarioAllStars-NX) | [Link](https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/) |  |  
+| 🟢 Super Mario Kart | 0.2.1 | 13/12/2026 | [Niecks90/<br>supermk-nx](https://github.com/Niecks90/supermk-nx) |  |  | 
 | Super Mario World | 1.0.4 | 05/12/2026 | [wiredlainn/<br>wide-snes-NX](https://gitlab.com/wiredlainn/wide-snes-NX) | [Link](https://gbatemp.net/threads/super-mario-world-16-9-wide-snes-port-for-the-nintendo-switch.686814/) |  |  
 
 - 1/14 updated 14/12/2026  
