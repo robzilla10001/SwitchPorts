@@ -860,7 +860,8 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | 🟢 Beat Banger | 7.7.0 | 09/12/2026 | [Bizzerowasnotavailable/<br>beatbanger-nx](https://github.com/Bizzerowasnotavailable/beatbanger-nx) | |  |  
 | 🟢 The Binding of Isaac: Repentance+ | 0.2.6 | 10/12/2026 | [antoniotorres02/<br>isaac-switch-native](https://github.com/antoniotorres02/isaac-switch-native) | [Link](https://gbatemp.net/threads/binding-of-isaac-repentance-port.685733/) |  |  
 | Black & White | 0.4.0 | 27/10/2026 | [gitgarage/<br>openblack](https://github.com/gitgarage/openblack) | [Link](https://gbatemp.net/threads/release-openblack-for-switch-black-white-2001-on-nintendo-switch.685558/) |  |  
-| 🟢 Buckshot Roulette | 1.0.1 | 13/12/2026 | [HolyJoey/<br>buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | |  |  
+| 🟢 BRAZILIAN DRUG DEALER 3 | 1.1.0 | 27/12/2026 | [Bizzerowasnotavailable/<br>BDD3-nx](https://github.com/Bizzerowasnotavailable/bdd3-nx) | |  |
+| 🟢 Buckshot Roulette | 1.0.1 | 13/12/2026 | [HolyJoey/<br>buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | |  |    
 | Call of Duty - Black Ops | 1.1.1 | 30/11/2026 | [HDErick/<br>OpenBLOPS-NX](https://github.com/HDErick/OpenBLOPS-NX) | |  |  
 | Call of Duty - Black Ops II | 0.4.3 | 30/11/2026 | [HDErick/<br>BO2-Requiem-NX](https://github.com/HDErick/BO2-Requiem-NX) | |  |  
 | Call of Duty / United Offensive | 0.4.0 / 0.3.0 | 01/11/2026 | [cznn999/<br>cod-nx](https://github.com/cznn999/cod-nx) | [Link](https://gbatemp.net/threads/release-call-of-duty-2003-united-offensive-nintendo-switch-native-port.685952/) |  |  
