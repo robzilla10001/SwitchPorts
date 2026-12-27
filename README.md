@@ -148,6 +148,7 @@ Alphabetized by system  (27)
 ⎯ [Sega Saturn](#saturn)  
 ⎯ [Sony Playstation](#psx)  
 ⎯ [Sony Playstation 2](#ps2)  
+⎯ [Sony Playstation 3](#ps3)  
 ⎯ [Sony Playstation 4](#ps4)  
 ⎯ [Sony Playstation Portable](#psp)  
 ⎯ [Sony Playstation Vita](#psv)  
@@ -1035,6 +1036,14 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Twisted Metal: Black | 1.0.0 | 23/11/2026 | [alexyt2021es/<br>TMB-NX](https://gitlab.com/alexyt2021es/TMB-NX) | |  |  
 
 - 3/15 updated 14/12/2026  
+⎯ [Top](#toc)
+
+<a id="ps3"></a>  
+### Sony Playstation 3
+| Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |  
+| --- | --- | --- | --- | --- | --- |  
+| 🟢 Invizimals: The Lost Kingdom | 1.0 | 27/12/2026 | [WarriorCrystal/<br>InvizimalsTLKNX](https://github.com/WarriorCrystal/InvizimalsTLKNX) | |  |  
+
 ⎯ [Top](#toc)
 
 <a id="ps4"></a>  
