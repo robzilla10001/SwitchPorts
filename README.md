@@ -1042,7 +1042,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 ### Sony Playstation 3
 | Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |  
 | --- | --- | --- | --- | --- | --- |  
-| 🟢 Invizimals: The Lost Kingdom | 1.0 | 27/12/2026 | [WarriorCrystal/<br>InvizimalsTLKNX](https://github.com/WarriorCrystal/InvizimalsTLKNX) | |  |  
+| 🟢 Invizimals: The Lost Kingdom | 1.0.1 | 27/12/2026 | [WarriorCrystal/<br>InvizimalsTLKNX](https://github.com/WarriorCrystal/InvizimalsTLKNX) | |  |  
 
 ⎯ [Top](#toc)
 
