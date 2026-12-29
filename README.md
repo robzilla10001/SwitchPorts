@@ -699,6 +699,7 @@ Alphabetized by system  (27)
 | Diddy Kong Racing | 1.2.1 | 12/08/2026 | [boraeskicioglu/<br>goldenballoon_nx](https://github.com/boraeskicioglu/goldenballoon_nx) | [Link](https://gbatemp.net/threads/diddy-kong-racing-golden-balloon-switch-port.683670/) |  |  
 | Donkey Kong 64 | 1.1.2 | 11/10/2026 | [Trinalord777/<br>DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) | [Link](https://gbatemp.net/threads/dk64-reconkgpiled-nx-port.685111/) |  |  
 | F-Zero X | 1.0.1 | 14/08/2026 | [PalindromicBreadLoaf/<br>NX-Diffuser](https://github.com/PalindromicBreadLoaf/NX-Diffuser) | |  |  
+| 🟢 Harvest Moon 64 | *pre-alpha* | 29/12/2026 | [victorgrodriguesm7/<br>haverst-moon-64-sw](https://github.com/victorgrodriguesm7/haverst-moon-64-sw) |  |  |  
 | Jet Force Gemini | 1.0.0-alpha.1 | 08/12/2026 | [guiwege/<br>jetforcegemini-nx](https://github.com/guiwege/jetforcegemini-nx) | |  |  
 | The Legend of Zelda:<br>Majora's Mask (YoshiCrystal9) | 4.0.0 nx | 30/01/2026 | [YoshiCrystal9/<br>2ship2harkinian-Switch](https://github.com/YoshiCrystal9/2ship2harkinian-Switch/) | [Link](https://gbatemp.net/threads/majoras-mask-switch-port-2ship-2harkinian.667996/) |  |  
 | 🟢 The Legend of Zelda:<br>Majora's Mask (reflex909) | 5.0.1 v7.2 | 12/12/2026 | [reflex909/<br>2ship2harkinian-Switch](https://github.com/reflex909/2ship2harkinian-Switch) | [Link](https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/) |  |  
