@@ -228,7 +228,7 @@ Alphabetized by system  (27)
 | Disney Crossy Road | 1.0.2 | 01/10/2026 | [aks796/<br>dcr_sea_nx](https://github.com/aks796/dcr_sea_nx) | |  |  
 | Flappy Birds Family | 1.0.2 | 01/10/2026 | [aks796/<br>flappybirdsfamily_nx](https://github.com/aks796/flappybirdsfamily_nx) | |  |  
 | Gangstar: Miami Vindication | 0.1.0 | 27/11/2026 | [iqbalriz/<br>gangstarmiami_nx](https://github.com/iqbalriz/gangstarmiami_nx) | |  |  
-| Gangstar Rio: City of Saints | 0.1.0 | 29/12/2026 | [Hellmic33/ gangstarrio_nx](https://github.com/Hellmic33/gangstarrio_nx) | | |
+| Gangstar Rio: City of Saints | 0.1.0 | 29/12/2026 | [Hellmic33/<br>gangstarrio_nx](https://github.com/Hellmic33/gangstarrio_nx) | [GBATemp](https://gbatemp.net/threads/release-gangstar-rio-city-of-saints-switch-port-experimental.688098/) |  |
 | 🟢 Gangstar: West Coast Hustle | 0.1.0 | 08/12/2026 | [iqbalriz/<br>gangstarwch_nx](https://github.com/iqbalriz/gangstarwch_nx) | |  |  
 | Hero of Sparta | 0.1.0 | 02/12/2026 | [iqbalriz/<br>heroofsparta_nx](https://github.com/iqbalriz/heroofsparta_nx) | |  |  
 | James Cameron's Avatar | 0.1.0 | 27/11/2026 | [iqbalriz/<br>avatar_nx](https://github.com/iqbalriz/avatar_nx) | |  |  
