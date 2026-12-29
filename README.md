@@ -479,6 +479,7 @@ Alphabetized by system  (27)
 | Need for Speed: Underground | 0.4.0 | 15/10/2026 | [antoxa2584x/<br>nfsu1-sw](https://github.com/antoxa2584x/nfsu1-sw) | |  |  
 | Need for Speed: Underground 2 | 0.5.13 | 18/10/2026 | [antoxa2584x/<br>nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10916795) |  |  
 | 🟢 NFL Street 2 | 0.9.1 | 11/12/2026 | [sBananz/<br>nflstreet2](https://github.com/sBananz/nflstreet2) | [Link](https://gbatemp.net/threads/nfl-street-xbox-ver-pal-switch-port.687434/) |  |  
+| 🟢 Ninja Gaiden Black | 0.9.0-rc16 *pre-release* | 29/12/2026 | [0x424a/<br>ngb-nx](https://github.com/0x424a/ngb-nx) | |  |  
 | Poker Smash | 1.0.0 | 26/11/2026 | [ChanseyIsTheBest/<br>pokersmash-nx](https://github.com/ChanseyIsTheBest/pokersmash-nx) | |  |  
 | 🟢 Prince of Persia: Sands of Time | 1.1 | 09/12/2026 | [barelyagamer/<br>rePOP-Switch](https://github.com/barelyagamer/rePOP-Switch) | |  |  
 | 🟢 Psi-Ops: The Mindgate Conspiracy | 0.1.0 | 08/12/2026 | [ModSeS/<br>Psi-Ops-Switch](https://github.com/ModSeS/Psi-Ops-Switch) | |  |  
