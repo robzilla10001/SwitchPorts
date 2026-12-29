@@ -482,6 +482,7 @@ Alphabetized by system  (27)
 | Poker Smash | 1.0.0 | 26/11/2026 | [ChanseyIsTheBest/<br>pokersmash-nx](https://github.com/ChanseyIsTheBest/pokersmash-nx) | |  |  
 | 🟢 Prince of Persia: Sands of Time | 1.1 | 09/12/2026 | [barelyagamer/<br>rePOP-Switch](https://github.com/barelyagamer/rePOP-Switch) | |  |  
 | 🟢 Psi-Ops: The Mindgate Conspiracy | 0.1.0 | 08/12/2026 | [ModSeS/<br>Psi-Ops-Switch](https://github.com/ModSeS/Psi-Ops-Switch) | |  |  
+| 🟢 Scrapland | *development* | 29/12/2026 | [vault-boy-13/<br>scrapcomp-nx](https://github.com/vault-boy-13/scrapcomp-nx) | |  |  
 | Shadow the Hedgehog | 0.5.0 | 19/11/2026 | [FurryLilManChild/<br>Shadow-nx](https://github.com/FurryLilManChild/Shadow-nx) | |  |  
 | Sonic Heroes | 0.5.0 | 14/11/2026 | [FurryLilManChild/<br>sheroes-nx](https://github.com/FurryLilManChild/sheroes-nx) | |  |  
 | Soulcalibur II | 0.5.0 | 20/11/2026 | [markaurel13/<br>soulcalibur2-nx](https://github.com/markaurel13/soulcalibur2-nx) | [Link](https://gbatemp.net/threads/soulcalibur-ii-for-nintendo-switch-includes-all-the-console-exclusive-characters-switch-port.686581/) |  |  
