@@ -1064,6 +1064,7 @@ Game | Version | Last Updated? | Link | GBATemp Thread? | Status? |
 | Dragons Crown Pro | 1.0.0 | 24/11/2026 | [DevCrashDay/<br>dragons-crown-pro-nx](https://github.com/DevCrashDay/dragons-crown-pro-nx) | |  |  
 | God of War Collection | v1.4 | 23/11/2026 | [gerisson1996/<br>gow-collection-nx](https://github.com/gerisson1996/gow-collection-nx) | [Link](https://gbatemp.net/threads/release-god-of-war-collection-nx-v1-2-native-switch-port-of-god-of-war-i-ii-ps-vita-static-recompilation.686632/) |  |  
 | 🟢 The Sims | 1.0.0 | 13/12/2026 | [Reyanon/<br>VitaSim-NX](https://github.com/Reyanon/VitaSim-NX) | [Link](https://gbatemp.net/threads/vitasim-nx-v1-0-0-a-port-of-the-sims-1-pc-to-the-nintendo-switch.687551/) |  |  
+| 🟢 Uncharted: Golden Abyss | 0.13.0 | 30/12/2026 | [guivillar/<br>uncharted-golden-abyss-nx](https://github.com/guivillar/uncharted-golden-abyss-nx/blob/main/README.en.md) | |  |  
 
 - 1/3 updated 14/12/2026
 ⎯ [Top](#toc)
