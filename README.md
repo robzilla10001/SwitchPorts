@@ -549,6 +549,7 @@ Alphabetized by system  (27)
 | Feeding Frenzy | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
 | Feeding Frenzy 2: Shipwreck Showdown | 1.0.1 | 24/11/2026 | [ChanseyIsTheBest/<br>feedingfrenzy2-nx](https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx) | [Link](https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/) |  |  
 | Final Fantasy XIII | 1.0.1 | 20/11/2026 | [recomp-nx/<br>fnxf_xiii](https://github.com/recomp-nx/fnxf_xiii) | |  |  
+| 🟢 FIFA 16 | 0.2.0-beta | 30/12/2026 | [Spawnn-7/<br>FIFA-16-nx](https://github.com/Spawnn-7/FIFA-16-nx) | | 🟨 |  
 | 🟢 FIFA Street | 0.91.0 | 07/12/2026 | [JohnJames29/<br>Street12-NX](https://github.com/JohnJames29/Street12-NX) | |  |  
 | Final Fantasy XIII-2 (BlackDes1) | 1.1.1 | 19/11/2026 | [BlackDes1/<br>FFXIII-2-NX](https://github.com/BlackDes1/FFXIII-2-NX) | |  |  
 | Final Fantasy XIII-2 (recomp-nx) | 1.0.1 | 05/12/2026 | [recomp-nx/<br>fnxf_xiii-2](https://github.com/recomp-nx/fnxf_xiii-2) | |  |  
@@ -582,7 +583,7 @@ Alphabetized by system  (27)
 | Mass Effect 2 | *pre-release* | 04/12/2026 | [VibePorter/<br>Lazarus](https://github.com/VibePorter/Lazarus) | [Link](https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/) |  |  
 | Max Payne 3 | *released* | 06/12/2026 | [VasilkovND/<br>mp3-nx](https://github.com/VasilkovND/mp3-nx) | |  |  
 | Metal Gear Rising: Revengeance (tuacapoo) | 0.2.2 | 23/10/2026 | [tuancapoo/<br>mgr-nx-deko](https://github.com/tuancapoo/mgr-nx-deko) | |  |
-| Metal Gear Rising: Revengeance (Spawnn-7) | 0.4 | 26/11/2026 | [Spawnn-7/<br>Mgrr-nx](https://github.com/Spawnn-7/Mgrr-nx) | |  |    
+| 🟢 Metal Gear Rising: Revengeance (Spawnn-7) | 1.0 | 14/12/2026 | [Spawnn-7/<br>Mgrr-nx](https://github.com/Spawnn-7/Mgrr-nx) | | 🟩 |  
 | 🟢 Metal Gear Solid V: The Phantom Pain | *alpha* | 10/12/2026 | [davidwstt/<br>mgsv-recomp](https://github.com/davidwstt/mgsv-recomp) | |  |  
 | Midnight Club Los Angeles | 0.3.0-c330 | 30/11/2026 | [Wivi2013/<br>mcla-nx](https://github.com/Wivi2013/mcla-nx) |  |  
 | Mini Ninjas | 1.0.8 | 05/11/2026 | [infriker/<br>mini-ninjas-nx](https://github.com/infriker/mini-ninjas-nx) | |  |  
