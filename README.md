@@ -453,10 +453,12 @@ Alphabetized by system  (27)
 | Castlevania: Curse of Darkness | 0.5.0 | 29/10/2026 | [FurryLilManChild/<br>cod-nx](https://github.com/FurryLilManChild/cod-nx) | |  |  
 | Cold Fear | 0.1.37 | 11/11/2026 | [gerisson1996/<br>COLD-FEAR-NX-PORT](https://github.com/gerisson1996/COLD-FEAR-NX-PORT) | [Link](https://gbatemp.net/threads/cold-fear-nx-port-xbox-classic.685667/) |  |  
 | Conker: Live & Reloaded | 0.57.0 | 07/11/2026 | [rashevskyv/<br>conker-lr-recomp](https://github.com/rashevskyv/conker-lr-recomp) | [Link](https://github.com/rashevskyv/conker-lr-recomp) |  |  
+| 🟢 Conker: Live & Reloaded (ip-xc) | 0.2 | 02/01/2027 | [ip-xc/<br>conkerlr-nx](https://github.com/ip-xc/conkerlr-nx) | |  |  
 | Crazy Taxi 3: High Roller | 0.5.0 | 16/11/2026 | [FurryLilManChild/<br>CT3-nx](https://github.com/FurryLilManChild/CT3-nx) | |  |  
 | Dead or Alive 2 Ultimate | *released* | 12/11/2026 | [toniisound/<br>doa2u-nx](https://github.com/toniisound/doa2u-nx) | [Link](https://gbatemp.net/threads/dead-or-alive-2-ultimate-wip.686023/) |  |  
 | Dead or Alive 3 | *released* | 01/11/2026 | [toniisound/<br>doa3-nx](https://github.com/toniisound/doa3-nx) | [Link](https://gbatemp.net/threads/release-dead-or-alive-3-wip.685748/) |  |  
 | Def Jam: Fight for NY | 1.0.0 | 09/10/2026 | [R-drg/<br>defjam-sw](https://github.com/R-drg/defjam-sw) | |  |  
+| 🟢 Fable: The Lost Chapters | 0.4.2 | 30/12/2026 | [ip-xc/<br>fable-nx](https://github.com/ip-xc/fable-nx) | |  |  
 | FIFA Street | 0.1.0 | 28/10/2026 | [xsaja/<br>street-nx](https://github.com/xsaja/street-nx) | |  |  
 | FIFA Street 2 | 0.1.0 | 09/11/2026 | [xsaja/<br>street2-nx](https://github.com/xsaja/street2-nx) | |  |  
 | Flatout 2 | 0.2.1 | 18/10/2026 | [antoxa2584x/<br>flatout2-sw](https://github.com/antoxa2584x/flatout2-sw) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10924028) |  |  
@@ -476,7 +478,9 @@ Alphabetized by system  (27)
 | NBA Street: Vol 2 | 1.2.5 | 01/12/2026 | [sBananz/<br>STREETV2-NX](https://github.com/sBananz/STREETV2-NX) | [Link](https://gbatemp.net/threads/streetv2-nx-nba-street-v2-native-switch-port.686932/unread) |  |  
 | NBA Street: Vol 3 | 1.0.0 | 02/12/2026 | [sBananz/<br>nbastreet3](https://github.com/sBananz/nbastreet3) | |  |  
 | Need for Speed: Carbon | 0.2.4 | 18/10/2026 | [antoxa2584x/<br>nfsuc-sw](https://github.com/antoxa2584x/nfsuc-sw) | [Link](https://gbatemp.net/threads/need-for-speed-carbon-switch-port.685045/) |  |  
+| 🟢 Need for Speed: Most Wanted | 0.1 | 30/12/2026 | [ip-xc/<br>razor-nx](https://github.com/ip-xc/razor-nx) | |  |  
 | Need for Speed: Underground | 0.4.0 | 15/10/2026 | [antoxa2584x/<br>nfsu1-sw](https://github.com/antoxa2584x/nfsu1-sw) | |  |  
+| 🟢 Need for Speed: Underground (ip-xc) | 0.1 | 02/01/2027 | [ip-xc/<br>olympic-nx](https://github.com/ip-xc/olympic-nx) | |  |  
 | Need for Speed: Underground 2 | 0.5.13 | 18/10/2026 | [antoxa2584x/<br>nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | [Link](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10916795) |  |  
 | 🟢 NFL Street 2 | 0.9.1 | 11/12/2026 | [sBananz/<br>nflstreet2](https://github.com/sBananz/nflstreet2) | [Link](https://gbatemp.net/threads/nfl-street-xbox-ver-pal-switch-port.687434/) |  |  
 | Poker Smash | 1.0.0 | 26/11/2026 | [ChanseyIsTheBest/<br>pokersmash-nx](https://github.com/ChanseyIsTheBest/pokersmash-nx) | |  |  
